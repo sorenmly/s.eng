@@ -4,6 +4,8 @@
 int main() {
   seng::window window(640, 360, "s.eng");
 
+  seng::input input(window);
+
   std::cout << seng::vec2<double>(1., 1.).length() << std::endl;
   std::cout << seng::vec2<double>(3, 4).normalize() << std::endl;
 
@@ -20,6 +22,9 @@ int main() {
     window.eventUpdate();
 
     seng::renderer::clear(seng::vec4<double>(1.0, 1.0, 0.0, 1.0));
+    std::cout << "w: "
+              << input.input_key_pressed(seng::input::InputKey::INPUT_KEY_W)
+              << std::endl;
 
     window.drawUpdate();
   }
