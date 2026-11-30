@@ -15,7 +15,8 @@ The documentation is available at https://sorenmly.github.io/s.eng. Please, if y
 **Build**:
 - With all the dependencies set up, run 
 ```bash
-cmake -S . -B build
+chmod +x ./build
+./build
 ```
 in the root directory.
 
