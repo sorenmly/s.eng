@@ -1,7 +1,13 @@
 #pragma once
+#include <Window.h>
 
 namespace seng {
-typedef enum {
+class input {
+private:
+  seng::window &window;
+
+public:
+  enum class InputKey {
     /* Teclas alfanuméricas */
     INPUT_KEY_SPACE,
     INPUT_KEY_APOSTROPHE,
@@ -144,8 +150,9 @@ typedef enum {
     INPUT_KEY_RIGHT_SUPER,
 
     INPUT_KEY_MENU
+  };
+  bool input_key_pressed(InputKey key);
 
-} InputKey;
-
-int input_key_presseed(InputKey key);
-}
+  input(seng::window &window) noexcept;
+};
+} // namespace seng
