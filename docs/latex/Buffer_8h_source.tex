@@ -1,0 +1,56 @@
+\doxysection{Buffer.\+h}
+\hypertarget{Buffer_8h_source}{}\label{Buffer_8h_source}\index{engine/src/Renderer/Buffer.h@{engine/src/Renderer/Buffer.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <Renderer.h>}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00023\ \textcolor{keyword}{enum\ class}\ SENG\_BufferType\ \{}
+\DoxyCodeLine{00025\ \ \ StreamDraw,}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00028\ \ \ StaticDraw,}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00031\ \ \ DynamicDraw}
+\DoxyCodeLine{00032\ \};}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00044\ \textcolor{keyword}{typedef}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ GLenum;}
+\DoxyCodeLine{00045\ GLenum\ toGLBufferType(SENG\_BufferType\ bf);}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00061\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classBuffer_a92fd371409790ee64d2ca9bdaec2dd1a}{Buffer}}\ \{}
+\DoxyCodeLine{00062\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00068\ \ \ \mbox{\hyperlink{classBuffer_a92fd371409790ee64d2ca9bdaec2dd1a}{Buffer}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00075\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classBuffer_a0778d71a0805307d1bf2da125e02052f}{bind}}()\ =\ 0;}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00090\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classBuffer_a8c2897c184b255ba4e08448aba042eb4}{setData}}(\textcolor{keywordtype}{size\_t}\ size,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{void}\ *data,}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SENG\_BufferType\ btype)\ =\ 0;}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00101\ \ \ \mbox{\hyperlink{classBuffer_a7e1968d0cd842d427ce9e6c1df47a9e1}{Buffer}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classBuffer_a92fd371409790ee64d2ca9bdaec2dd1a}{Buffer}}\ \&other)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00111\ \ \ \mbox{\hyperlink{classBuffer_a92fd371409790ee64d2ca9bdaec2dd1a}{Buffer}}\ \&\mbox{\hyperlink{classBuffer_ae8ad38bd6207801957c6d2ce5364c819}{operator=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classBuffer_a92fd371409790ee64d2ca9bdaec2dd1a}{Buffer}}\ \&other)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00112\ }
+\DoxyCodeLine{00119\ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{classBuffer_aca41f42f665cd786b28b17addb2c738e}{\string~Buffer}}()\ =\ 0;}
+\DoxyCodeLine{00120\ }
+\DoxyCodeLine{00121\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00123\ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classBuffer_a6b1dd0a05b24d4668973df226842326f}{id}};}
+\DoxyCodeLine{00124\ \};}
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00139\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classVBO_af5a8b2397bb46be7e78a692c348754c9}{VBO}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classBuffer_a92fd371409790ee64d2ca9bdaec2dd1a}{Buffer}}\ \{}
+\DoxyCodeLine{00140\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00146\ \ \ \mbox{\hyperlink{classVBO_af5a8b2397bb46be7e78a692c348754c9}{VBO}}();}
+\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00154\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classVBO_a63c913f623e45e6e7c03506a6705ea21}{bind}}();}
+\DoxyCodeLine{00155\ }
+\DoxyCodeLine{00169\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classVBO_a6239d35d0cea803c4e056a2d20f64981}{setData}}(\textcolor{keywordtype}{size\_t}\ size,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{void}\ *data,\ SENG\_BufferType\ btype);}
+\DoxyCodeLine{00170\ }
+\DoxyCodeLine{00178\ \ \ \mbox{\hyperlink{classVBO_a6d82cd3fd1e4336e4d1afe81cde8d808}{VBO}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classVBO_af5a8b2397bb46be7e78a692c348754c9}{VBO}}\ \&other)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00179\ }
+\DoxyCodeLine{00188\ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classVBO_aed7160a96e5c510cbc4d8ad4869bce83}{operator=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classVBO_af5a8b2397bb46be7e78a692c348754c9}{VBO}}\ \&other)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00189\ }
+\DoxyCodeLine{00196\ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{classVBO_a3b1d76f875e2e49caa2631132480416b}{\string~VBO}}()\ =\ 0;}
+\DoxyCodeLine{00197\ \};}
+
+\end{DoxyCode}

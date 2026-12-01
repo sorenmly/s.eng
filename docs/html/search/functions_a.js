@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['vec2_0',['vec2',['../classseng_1_1vec2.html#abfa741f8d6a951c2307702da6dd9ca62',1,'seng::vec2']]],
-  ['vec3_1',['vec3',['../classseng_1_1vec3.html#a6b2c2be849dd227d912cc73fc55a5d05',1,'seng::vec3']]],
-  ['vec4_2',['vec4',['../classseng_1_1vec4.html#a08f407227072de1faa8d1ff509b40486',1,'seng::vec4']]]
+  ['setdata_0',['setData',['../classBuffer.html#a8c2897c184b255ba4e08448aba042eb4',1,'Buffer::setData()'],['../classVBO.html#a6239d35d0cea803c4e056a2d20f64981',1,'VBO::setData()']]],
+  ['shouldclose_1',['shouldClose',['../classseng_1_1window.html#a567d103dbbdb4405b51f20e47608f0fd',1,'seng::window']]]
 ];

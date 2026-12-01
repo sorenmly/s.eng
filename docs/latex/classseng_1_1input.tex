@@ -1,0 +1,173 @@
+\doxysection{seng\+::input Class Reference}
+\hypertarget{classseng_1_1input}{}\label{classseng_1_1input}\index{seng::input@{seng::input}}
+\doxysubsubsection*{Public Types}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classseng_1_1input_a9be4719b5be08bcabc75d226ce62c7f7}\label{classseng_1_1input_a9be4719b5be08bcabc75d226ce62c7f7} 
+enum class {\bfseries Input\+Key} \{ \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+SPACE}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+APOSTROPHE}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+COMMA}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+MINUS}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+PERIOD}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+SLASH}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+0}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+1}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+2}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+3}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+4}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+5}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+6}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+7}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+8}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+9}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+SEMICOLON}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+EQUAL}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+A}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+B}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+C}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+D}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+E}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+F}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+G}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+H}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+I}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+J}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+K}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+L}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+M}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+N}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+O}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+P}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+Q}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+R}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+S}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+T}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+U}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+V}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+W}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+X}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+Y}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+Z}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+LEFT\+\_\+\+BRACKET}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+BACKSLASH}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+RIGHT\+\_\+\+BRACKET}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+GRAVE\+\_\+\+ACCENT}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+WORLD\+\_\+1}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+WORLD\+\_\+2}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+ESCAPE}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+ENTER}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+TAB}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+BACKSPACE}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+INSERT}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+DELETE}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+RIGHT}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+LEFT}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+DOWN}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+UP}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+PAGE\+\_\+\+UP}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+PAGE\+\_\+\+DOWN}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+HOME}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+END}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+CAPS\+\_\+\+LOCK}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+SCROLL\+\_\+\+LOCK}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+NUM\+\_\+\+LOCK}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+PRINT\+\_\+\+SCREEN}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+PAUSE}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F1}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F2}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F3}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+F4}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F5}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F6}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F7}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+F8}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F9}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F10}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F11}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+F12}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F13}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F14}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F15}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+F16}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F17}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F18}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F19}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+F20}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F21}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F22}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F23}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+F24}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+F25}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+0}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+1}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+2}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+3}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+4}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+5}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+6}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+7}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+8}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+9}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+\+DECIMAL}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+\+DIVIDE}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+\+MULTIPLY}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+\+SUBTRACT}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+\+ADD}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+\+ENTER}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+KP\+\_\+\+EQUAL}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+LEFT\+\_\+\+SHIFT}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+LEFT\+\_\+\+CONTROL}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+LEFT\+\_\+\+ALT}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+LEFT\+\_\+\+SUPER}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+RIGHT\+\_\+\+SHIFT}
+, \newline
+{\bfseries INPUT\+\_\+\+KEY\+\_\+\+RIGHT\+\_\+\+CONTROL}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+RIGHT\+\_\+\+ALT}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+RIGHT\+\_\+\+SUPER}
+, {\bfseries INPUT\+\_\+\+KEY\+\_\+\+MENU}
+ \}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classseng_1_1input_a4c628e13e28e620eaebd8af50a46e43a}\label{classseng_1_1input_a4c628e13e28e620eaebd8af50a46e43a} 
+bool {\bfseries input\+\_\+key\+\_\+pressed} (Input\+Key key)
+\item 
+\Hypertarget{classseng_1_1input_a1b0f8bb6ea55113f37f9f5ce217523cc}\label{classseng_1_1input_a1b0f8bb6ea55113f37f9f5ce217523cc} 
+{\bfseries input} (\mbox{\hyperlink{classseng_1_1window}{seng\+::window}} \&\mbox{\hyperlink{classseng_1_1window}{window}}) noexcept
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/include/seng/Inputs.\+h\item 
+engine/src/Inputs.\+cpp\end{DoxyCompactItemize}

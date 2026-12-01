@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['clear_0',['clear',['../classseng_1_1renderer.html#a83645272c72b9608044f37aef07bd8e3',1,'seng::renderer::clear(seng::vec4&lt; double &gt; color)'],['../classseng_1_1renderer.html#a897048ec5d08cf88fa9b6526ef32bdad',1,'seng::renderer::clear(seng::vec4&lt; float &gt; color)']]]
+  ['bind_0',['bind',['../classBuffer.html#a0778d71a0805307d1bf2da125e02052f',1,'Buffer::bind()'],['../classVBO.html#a63c913f623e45e6e7c03506a6705ea21',1,'VBO::bind()']]],
+  ['buffer_1',['Buffer',['../classBuffer.html#a92fd371409790ee64d2ca9bdaec2dd1a',1,'Buffer::Buffer()=default'],['../classBuffer.html#a7e1968d0cd842d427ce9e6c1df47a9e1',1,'Buffer::Buffer(const Buffer &amp;other)=delete']]]
 ];
