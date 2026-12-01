@@ -15,8 +15,9 @@ FetchContent_MakeAvailable(glfw)
 find_package(OpenGL REQUIRED)
 
 add_library(seng SHARED src/Core.cpp src/Window.cpp src/Logging.cpp
-  src/Util.cpp src/Renderer/Renderer.cpp src/Inputs.cpp src/Renderer/Buffer.cpp)
+  src/Util.cpp src/Renderer/Renderer.cpp src/Inputs.cpp src/Renderer/Buffer.cpp
+  src/Renderer/Shader.cpp)
 
 target_compile_definitions(seng PUBLIC SENG_LOG)
-target_include_directories(seng PUBLIC include/seng PRIVATE src/)
+target_include_directories(seng PUBLIC include/seng PRIVATE src/Renderer)
 target_link_libraries(seng PRIVATE OpenGL::GL glfw glad)
