@@ -7,7 +7,7 @@
 #include <filesystem>
 #include <glad/glad.h>
 #include <iostream>
-
+/* TODO: Implement the missing shader and finish this class/wrapper */
 int main() {
 
   seng::window window(640, 360, "triangle test");
@@ -28,14 +28,19 @@ int main() {
 
   vao.setAttribute(0, 3, SENG_Types::Float, false, 3 * sizeof(float),
                    (void *)0);
+  double count = 0.0;
 
   vao.unbind();
   while (!window.shouldClose()) {
     window.eventUpdate();
-
-    seng::renderer::clear(seng::vec4<float>{.4f, .3f, .2f, 1.0f});
+    count += 0.01;
+    seng::renderer::clear(seng::vec4<float>{.4f, 0.3f, .2f, 1.0f});
 
     shaderprogram.bind();
+    shaderprogram.setVec3("col",
+                          seng::vec3<float>{(float)std::sin(count),
+                                            (float)std::sin(count * .5) * 2,
+                                            (float)std::sin(count * .1)});
     vao.bind();
     glDrawArrays(GL_TRIANGLES, 0, 3);
     window.drawUpdate();

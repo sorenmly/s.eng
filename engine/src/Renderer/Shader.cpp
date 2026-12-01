@@ -72,10 +72,84 @@ Shader::~Shader() {
 
 ShaderProgram::ShaderProgram(Shader &vert, Shader &frag) {
   m_ID = glCreateProgram();
+
   glAttachShader(m_ID, vert.m_ID);
   glAttachShader(m_ID, frag.m_ID);
   glLinkProgram(m_ID);
+
+  glDetachShader(m_ID, vert.m_ID);
+  glDetachShader(m_ID, frag.m_ID);
 }
 void ShaderProgram::bind() const { glUseProgram(m_ID); }
 
 ShaderProgram::~ShaderProgram() { glDeleteProgram(m_ID); }
+
+void ShaderProgram::setInt(const std::string &name, int value) {
+  if (m_ID != 0) {
+    int loc = glGetUniformLocation(m_ID, name.c_str());
+
+    glUniform1i(loc, value);
+  }
+}
+
+void ShaderProgram::setFloat(const std::string &name, float value) {
+  if (m_ID != 0) {
+    int loc = glGetUniformLocation(m_ID, name.c_str());
+
+    glUniform1f(loc, value);
+  }
+}
+
+void ShaderProgram::setVec2(const std::string &name,
+                            const seng::vec2<int> &value) {
+  if (m_ID != 0) {
+    int loc = glGetUniformLocation(m_ID, name.c_str());
+
+    glUniform2i(loc, value.x, value.y);
+  }
+}
+
+void ShaderProgram::setVec2(const std::string &name,
+                            const seng::vec2<float> &value) {
+  if (m_ID != 0) {
+    int loc = glGetUniformLocation(m_ID, name.c_str());
+
+    glUniform2f(loc, value.x, value.y);
+  }
+}
+
+void ShaderProgram::setVec3(const std::string &name,
+                            const seng::vec3<int> &value) {
+  if (m_ID != 0) {
+    int loc = glGetUniformLocation(m_ID, name.c_str());
+
+    glUniform3i(loc, value.x, value.y, value.z);
+  }
+}
+
+void ShaderProgram::setVec3(const std::string &name,
+                            const seng::vec3<float> &value) {
+  if (m_ID != 0) {
+    int loc = glGetUniformLocation(m_ID, name.c_str());
+
+    glUniform3f(loc, value.x, value.y, value.z);
+  }
+}
+
+void ShaderProgram::setVec4(const std::string &name,
+                            const seng::vec4<int> &value) {
+  if (m_ID != 0) {
+    int loc = glGetUniformLocation(m_ID, name.c_str());
+
+    glUniform4i(loc, value.x, value.y, value.z, value.a);
+  }
+}
+
+void ShaderProgram::setVec4(const std::string &name,
+                            const seng::vec4<float> &value) {
+  if (m_ID != 0) {
+    int loc = glGetUniformLocation(m_ID, name.c_str());
+
+    glUniform4f(loc, value.x, value.y, value.z, value.a);
+  }
+}
