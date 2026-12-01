@@ -36,6 +36,8 @@ GLenum toGLType(SENG_Types type) {
   }
 }
 
+Buffer::~Buffer() = default;
+
 /* vbo */
 
 VBO::VBO() {
@@ -44,7 +46,7 @@ VBO::VBO() {
 }
 
 void VBO::bind() {
-  glBindBuffer(1, id);
+  glBindBuffer(GL_ARRAY_BUFFER, id);
   SENG_GL_CHECK();
 }
 
@@ -62,5 +64,12 @@ VAO::VAO() { glGenVertexArrays(1, &id); }
 void VAO::bind() { glBindVertexArray(id); }
 
 void VAO::unbind() { glBindVertexArray(0); }
+
+void VAO::setAttribute(unsigned int index, int attrib_size, SENG_Types type,
+                       bool is_normalized, int stride, const void *pointer) {
+  glVertexAttribPointer(index, attrib_size, toGLType(type), is_normalized,
+                        stride, pointer);
+  glEnableVertexAttribArray(index);
+}
 
 VAO::~VAO() { glDeleteVertexArrays(1, &id); }
