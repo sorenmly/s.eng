@@ -27,6 +27,15 @@ GLenum toGLBufferType(SENG_BufferType bf) {
   return 0;
 };
 
+GLenum toGLType(SENG_Types type) {
+  switch (type) {
+  case SENG_Types::Float:
+    return GL_FLOAT;
+  case SENG_Types::Int:
+    return GL_INT;
+  }
+}
+
 /* vbo */
 
 VBO::VBO() {
@@ -46,3 +55,12 @@ void VBO::setData(size_t size, const void *data, SENG_BufferType btype) {
 
 /* raii */
 VBO::~VBO() { glDeleteBuffers(1, &id); }
+
+/* vao */
+VAO::VAO() { glGenVertexArrays(1, &id); }
+
+void VAO::bind() { glBindVertexArray(id); }
+
+void VAO::unbind() { glBindVertexArray(0); }
+
+VAO::~VAO() { glDeleteVertexArrays(1, &id); }

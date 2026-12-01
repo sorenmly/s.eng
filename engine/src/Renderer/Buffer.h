@@ -1,6 +1,7 @@
 /**
  * @file Buffer.hpp
- * @brief Defines the abstract buffer interface and Vertex Buffer Object (VBO).
+ * @brief Defines the abstract buffer interface, Vertex Buffer Object (VBO) and
+ * the Vertex Array Object (VAO).
  *
  * This file provides the base abstraction for GPU buffer management,
  * allowing different buffer types to be handled through a common interface.
@@ -31,6 +32,8 @@ enum class SENG_BufferType {
   DynamicDraw
 };
 
+typedef unsigned int GLenum;
+
 /**
  * @brief Converts an engine buffer type into its corresponding OpenGL value.
  *
@@ -41,7 +44,6 @@ enum class SENG_BufferType {
  *
  * @return The corresponding OpenGL GLenum value.
  */
-typedef unsigned int GLenum;
 GLenum toGLBufferType(SENG_BufferType bf);
 
 /**
@@ -142,6 +144,8 @@ public:
    * @brief Constructs a VBO instance.
    *
    * GPU resource initialization is handled by the implementation.
+   *
+   * @note Wrapper to "glGenBuffers()"
    */
   VBO();
 
@@ -150,6 +154,8 @@ public:
    *
    * Makes this buffer available for subsequent vertex buffer
    * operations within the current OpenGL context.
+   *
+   * @note Wrapper to "glBindBuffers()"
    */
   virtual void bind();
 
@@ -164,7 +170,10 @@ public:
    * @param btype Intended buffer usage pattern.
    *
    * @note The buffer usage pattern influences how the graphics
-   *       driver may optimize memory allocation and data access.
+   *       driver may optimize memory allocation and data access. Although it's
+   * not a obligation measure under the hood.
+   *
+   * @note Wrapper to "glBufferData()"
    */
   virtual void setData(size_t size, const void *data, SENG_BufferType btype);
 
@@ -178,20 +187,122 @@ public:
   VBO(const VBO &other) = delete;
 
   /**
-   * @brief Deleted copy assignment operator.
-   *
-   * Prevents assignment between VBO instances.
-   *
-   * @param other VBO instance to assign.
-   * @return Not applicable.
-   */
-  bool operator=(const VBO &other) = delete;
-
-  /**
    * @brief Virtual destructor.
    *
    * Ensures proper cleanup when destroying VBO instances
    * through a base Buffer pointer.
    */
   virtual ~VBO() = 0;
+};
+
+/* VAO -----------------------------------*()*/
+
+/**
+ * @enum SENG_Types
+ *
+ * @brief Wrapper for types in OpenGL (GLenum in GL_FLOAT, GL_INT...)
+ *
+ */
+enum class SENG_Types { Float, Int };
+
+/**
+ *
+ * @brief Converts SENG_Types values into GLenum for OpenGL functions.
+ *
+ * @param type The SENG_Types that will be converted and returned.
+ *
+ */
+GLenum toGLType(SENG_Types type);
+
+/**
+ *
+ * @class VAO
+ *
+ * @brief Wrapper for the Vertex Array Object in OpenGL.
+ *
+ * Has functions, like bind() and setAttribute() to help handling OpenGL's VAO's
+ * with RAII.
+ *
+ *
+ * @note As mentioned above "[...] with RAII", you can't copy this class nor
+ * assign one to another to prevent shallow copy and a possible double-free.
+ */
+class VAO {
+protected:
+  /** @brief Id for OpenGL to referencee the VAO. */
+  unsigned int id;
+
+public:
+  /**
+   *
+   * @brief Generates the VAO as a resource in GPU and stores its Id in the "id"
+   * variable from the class.
+   *
+   * @note Wrapper to "glGenVertexArrays()"
+   */
+  VAO();
+
+  /**
+   *
+   * @brief Binds the current Vertex Array Object.
+   *
+   * @note Wrapper to "glBindVertexArray()"
+   */
+  void bind();
+
+  /**
+   *
+   * @brief Sends to the current Vertex Shader in the program an array of
+   * elements you define. The way the stride and how the data is organized in
+   the code is defined in this function too!
+   *
+   * @param index The index (location) of the attribute in vertex shader.
+   * @param attrib_size The size of the attribute, in dimensions (like vectors).
+   Can be from 1 to 4 (representing each vec dimension)
+   *
+   * @param type The value type described as SENG_Types.
+   * @param is_normalized If the data is mathematicaly normalized.
+   * @param stride The size of the stride (size of one vertex attribute so
+   OpenGL can jump to the other correctly).
+   * @param pointer Specifies the offset of the first component.
+   *
+   * @note Custom Wrapper to "glVertexAttribPointer()", including
+   "glEnableVertexAttribArray()"
+   */
+  void setAttribute(unsigned int index, int attrib_size, SENG_Types type,
+                    bool is_normalized, int stride, const void *pointer);
+
+  /**
+   *
+   * @brief Unbinds the current VAO.
+   *
+   * @note Wrapper to "glBindVertexArray(0)"
+   *
+   */
+  void unbind();
+
+  /**
+   *
+   * @brief Deletes the VAO.
+   *
+   * @note Virtual destructor to garantee implementation of data free.
+   *
+   */
+  virtual ~VAO();
+
+  /**
+   *
+   * @brief Copy constructor deleted to garantee RAII and prevent possible
+   * double-free.
+   *
+   */
+  VAO(const VAO &other) = delete;
+
+  /**
+   *
+   * @brief Operator "=" deleted to garantee RAII and prevent possible
+   * double-free.
+   *
+   */
+  VAO &operator=(const VAO &other) = delete;
 };
