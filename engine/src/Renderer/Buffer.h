@@ -187,12 +187,12 @@ public:
   VBO(const VBO &other) = delete;
 
   /**
-   * @brief Virtual destructor.
+   * @brief Deletes the VBO.
    *
    * Ensures proper cleanup when destroying VBO instances
    * through a base Buffer pointer.
    */
-  virtual ~VBO() = 0;
+  ~VBO();
 };
 
 /* VAO -----------------------------------*()*/
@@ -285,10 +285,9 @@ public:
    *
    * @brief Deletes the VAO.
    *
-   * @note Virtual destructor to garantee implementation of data free.
    *
    */
-  virtual ~VAO();
+  ~VAO();
 
   /**
    *
