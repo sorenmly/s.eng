@@ -6,5 +6,6 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 add_subdirectory(vendor)
 add_subdirectory(engine)
 add_subdirectory(example)
+add_subdirectory(tests)
 
 
