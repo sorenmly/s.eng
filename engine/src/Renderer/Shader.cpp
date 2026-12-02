@@ -4,8 +4,8 @@
 #include <fstream>
 #include <sstream>
 
-#include <Logging.h>
 #include <glad/glad.h>
+#include <utilities/Logging.h>
 
 GLenum toGLShaderType(SENG_ShaderType type) {
   switch (type) {
@@ -17,9 +17,9 @@ GLenum toGLShaderType(SENG_ShaderType type) {
 
   case SENG_ShaderType::Geometry:
     return GL_GEOMETRY_SHADER;
-
-    return 0;
   };
+
+  return 0;
 }
 Shader::Shader(const std::string &path, SENG_ShaderType type) {
   std::ifstream file(path);

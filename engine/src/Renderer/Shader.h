@@ -1,8 +1,8 @@
 #pragma once
 
 #include <Buffer.h>
-#include <Util.h>
 #include <string>
+#include <utilities/Util.h>
 
 enum class SENG_ShaderType {
   Vertex,

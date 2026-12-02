@@ -12,7 +12,7 @@
 
 #pragma once
 
-#include "Renderer.h"
+#include <rendering/Renderer.h>
 
 /**
  * @enum SENG_BufferType

@@ -1,13 +1,13 @@
 #include <Buffer.h>
-#include <Renderer.h>
 #include <Shader.h>
 #include <iostream>
+#include <rendering/Renderer.h>
 #include <seng.h>
 
 #include <filesystem>
 #include <glad/glad.h>
 #include <iostream>
-/* TODO: Implement the missing shader and finish this class/wrapper */
+
 int main() {
 
   seng::window window(640, 360, "triangle test");
