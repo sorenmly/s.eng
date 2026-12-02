@@ -195,6 +195,19 @@ public:
   ~VBO();
 };
 
+/* EBO -----------------------------------*()*/ //<< idk tf is this pattern
+                                                // fajskfdjkl
+class EBO : public Buffer {
+public:
+  EBO();
+
+  virtual void bind();
+
+  virtual void setData(size_t size, const void *data, SENG_BufferType btype);
+
+  ~EBO();
+};
+
 /* VAO -----------------------------------*()*/
 
 /**

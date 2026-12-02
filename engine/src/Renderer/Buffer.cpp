@@ -60,6 +60,17 @@ void VBO::setData(size_t size, const void *data, SENG_BufferType btype) {
 /* raii */
 VBO::~VBO() { glDeleteBuffers(1, &m_ID); }
 
+/* ebo */
+EBO::EBO() { glGenBuffers(1, &m_ID); }
+
+void EBO::bind() { glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, m_ID); }
+
+void EBO::setData(size_t size, const void *data, SENG_BufferType btype) {
+  glBufferData(GL_ELEMENT_ARRAY_BUFFER, size, data, toGLBufferType(btype));
+}
+
+EBO::~EBO() { glDeleteBuffers(1, &m_ID); }
+
 /* vao */
 VAO::VAO() { glGenVertexArrays(1, &m_ID); }
 
@@ -73,5 +84,7 @@ void VAO::setAttribute(unsigned int index, int attrib_size, SENG_Types type,
                         stride, pointer);
   glEnableVertexAttribArray(index);
 }
+
+/* raii */
 
 VAO::~VAO() { glDeleteVertexArrays(1, &m_ID); }

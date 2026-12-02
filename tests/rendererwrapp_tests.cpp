@@ -13,8 +13,18 @@ int main() {
   seng::window window(640, 360, "triangle test");
   seng::input input(window);
 
-  float vertices[] = {-0.5f, -0.5f, 0.0f, 0.5f, -0.5f, 0.0f, 0.0f, 0.5f, 0.0f};
-
+  /// from learnopengl.com*
+  float vertices[] = {
+      0.5f,  0.5f,  0.0f, // top right
+      0.5f,  -0.5f, 0.0f, // bottom right
+      -0.5f, -0.5f, 0.0f, // bottom left
+      -0.5f, 0.5f,  0.0f  // top left
+  };
+  unsigned int indices[] = {
+      // note that we start from 0!
+      0, 1, 3, // first triangle
+      1, 2, 3  // second triangle
+  };
   Shader vertex("tests/shaders/vertex.vert", SENG_ShaderType::Vertex);
   Shader fragment("tests/shaders/fragment.frag", SENG_ShaderType::Fragment);
 
@@ -22,10 +32,12 @@ int main() {
 
   VBO vbo;
   VAO vao;
+  EBO ebo;
   vao.bind();
   vbo.bind();
   vbo.setData(sizeof(vertices), vertices, SENG_BufferType::StaticDraw);
-
+  ebo.bind();
+  ebo.setData(sizeof(indices), indices, SENG_BufferType::StaticDraw);
   vao.setAttribute(0, 3, SENG_Types::Float, false, 3 * sizeof(float),
                    (void *)0);
   double count = 0.0;
@@ -42,7 +54,7 @@ int main() {
                                             (float)std::sin(count * .5) * 2,
                                             (float)std::sin(count * .1)});
     vao.bind();
-    glDrawArrays(GL_TRIANGLES, 0, 3);
+    glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
     window.drawUpdate();
   }
 }
