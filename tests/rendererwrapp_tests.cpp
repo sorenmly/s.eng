@@ -69,7 +69,6 @@ int main() {
 
   while (!window.shouldClose()) {
     window.eventUpdate();
-    count += 0.01;
     seng::renderer::clear(seng::vec4<float>{.4f, 0.3f, .2f, 1.0f});
 
     shaderprogram.bind();
