@@ -4,8 +4,10 @@ out vec4 FragColor;
 in vec3 ourCol;
 in vec2 TexCoord;
 
-uniform sampler2D ourTexture;
+uniform sampler2D tex1;
+uniform sampler2D tex2;
+
 void main()
 {
-  FragColor = texture(ourTexture, TexCoord) * vec4(ourCol, 1.0f);
+  FragColor = mix(texture(tex1, TexCoord), texture(tex2, TexCoord), 0.2);
 }

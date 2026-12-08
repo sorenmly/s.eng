@@ -36,6 +36,13 @@ int main() {
                   SENG_TextureFiltering::Linear, SENG_TextureFiltering::Nearest,
                   SENG_TextureType::TwoD, SENG_TextureColFormat::RGB});
 
+  Texture tex2("tests/images2.png",
+               TextureSettings{SENG_TextureWrapping::MirroredRepeat,
+                               SENG_TextureFiltering::Linear,
+                               SENG_TextureFiltering::Nearest,
+                               SENG_TextureType::TwoD,
+                               SENG_TextureColFormat::RGB});
+
   vao.bind();
   vbo.bind();
   vbo.setData(sizeof(vertices), vertices, SENG_BufferType::StaticDraw);
@@ -45,8 +52,13 @@ int main() {
                    (void *)(sizeof(float) * 3));
   vao.setAttribute(2, 2, SENG_Types::Float, false, sizeof(float) * 8,
                    (void *)(sizeof(float) * 6));
+
+  glActiveTexture(GL_TEXTURE0);
   tex.bind();
-  tex.make();
+
+  glActiveTexture(GL_TEXTURE1);
+  tex2.bind();
+
   ebo.bind();
   ebo.setData(sizeof(indices), indices, SENG_BufferType::StaticDraw);
 
@@ -62,8 +74,11 @@ int main() {
 
     shaderprogram.bind();
 
-    tex.bind();
     vao.bind();
+    shaderprogram.setInt("tex1", 0);
+    tex.bind();
+    shaderprogram.setInt("tex2", 1);
+    tex2.bind();
     glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
     window.drawUpdate();
   }
