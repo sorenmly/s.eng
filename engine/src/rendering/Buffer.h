@@ -12,8 +12,8 @@
 
 #pragma once
 
-#include <Renderer.h>
-#include <iostream>
+#include <rendering/Renderer.h>
+
 /**
  * @enum SENG_BufferType
  * @brief Specifies the intended usage pattern of a GPU buffer.
@@ -122,7 +122,7 @@ public:
 
 protected:
   /** @brief OpenGL identifier associated with this buffer object. */
-  unsigned int id;
+  unsigned int m_ID;
 };
 
 /**
@@ -195,6 +195,19 @@ public:
   ~VBO();
 };
 
+/* EBO -----------------------------------*()*/ //<< idk tf is this pattern
+                                                // fajskfdjkl
+class EBO : public Buffer {
+public:
+  EBO();
+
+  virtual void bind();
+
+  virtual void setData(size_t size, const void *data, SENG_BufferType btype);
+
+  ~EBO();
+};
+
 /* VAO -----------------------------------*()*/
 
 /**
@@ -230,7 +243,7 @@ GLenum toGLType(SENG_Types type);
 class VAO {
 protected:
   /** @brief Id for OpenGL to referencee the VAO. */
-  unsigned int id;
+  unsigned int m_ID;
 
 public:
   /**

@@ -1,8 +1,8 @@
-#include "../../../vendor/glad/include/glad/gl.h"
+#include <glad/gl.h>
 
-#include "../include/seng/Logging.h"
-#include "../include/seng/Window.h"
 #include <GLFW/glfw3.h>
+#include <core/Window.h>
+#include <utilities/Logging.h>
 
 static int glfw_count_init = 0;
 

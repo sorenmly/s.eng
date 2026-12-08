@@ -1,68 +1,85 @@
-#include "Renderer.h"
+#include "Texture.h"
 #include <Buffer.h>
-#include <iostream>
+#include <Shader.h>
+#include <rendering/Renderer.h>
 #include <seng.h>
 
 #include <glad/glad.h>
 
 int main() {
+
   seng::window window(640, 360, "triangle test");
   seng::input input(window);
 
-  float vertices[] = {-0.5f, -0.5f, 0.0f, 0.5f, -0.5f, 0.0f, 0.0f, 0.5f, 0.0f};
+  /// from learnopengl.com*
 
-  const char *vertexShaderSource =
-      "#version 330 core\n"
-      "layout (location = 0) in vec3 aPos;\n"
-      "void main()\n"
-      "{\n"
-      "   gl_Position = vec4(aPos.x, aPos.y, aPos.z, 1.0);\n"
-      "}\0";
-  const char *fragmentShaderSource =
-      "#version 330 core\n"
-      "out vec4 FragColor;\n"
-      "void main()\n"
-      "{\n"
-      "   FragColor = vec4(0.0f, 0.369f, 0.67f, 1.0f);\n"
-      "}\0";
-  unsigned int vertexShader;
-  vertexShader = glCreateShader(GL_VERTEX_SHADER);
+  float vertices[] = {
+      // positions          // colors           // texture coords
+      0.5f,  0.5f,  0.0f, 1.0f, 0.0f, 0.0f, 1.0f, 1.0f, // top right
+      0.5f,  -0.5f, 0.0f, 0.0f, 1.0f, 0.0f, 1.0f, 0.0f, // bottom right
+      -0.5f, -0.5f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, // bottom left
+      -0.5f, 0.5f,  0.0f, 1.0f, 1.0f, 0.0f, 0.0f, 1.0f  // top left
+  };
+  unsigned int indices[] = {0, 1, 2, 0, 2, 3};
 
-  glShaderSource(vertexShader, 1, &vertexShaderSource, NULL);
-  glCompileShader(vertexShader);
+  Shader vertex("tests/shaders/vertex.vert", SENG_ShaderType::Vertex);
+  Shader fragment("tests/shaders/fragment.frag", SENG_ShaderType::Fragment);
 
-  unsigned int fragmentShader;
-  fragmentShader = glCreateShader(GL_FRAGMENT_SHADER);
-  glShaderSource(fragmentShader, 1, &fragmentShaderSource, NULL);
-  glCompileShader(fragmentShader);
-
-  unsigned int shaderProgram;
-  shaderProgram = glCreateProgram();
-
-  glAttachShader(shaderProgram, vertexShader);
-  glAttachShader(shaderProgram, fragmentShader);
-  glLinkProgram(shaderProgram);
+  ShaderProgram shaderprogram(vertex, fragment);
 
   VBO vbo;
   VAO vao;
+  EBO ebo;
+  Texture tex("tests/images.jpg",
+              TextureSettings{
+                  SENG_TextureWrapping::MirroredRepeat,
+                  SENG_TextureFiltering::Linear, SENG_TextureFiltering::Nearest,
+                  SENG_TextureType::TwoD, SENG_TextureColFormat::RGB});
+
+  Texture tex2("tests/images2.png",
+               TextureSettings{SENG_TextureWrapping::MirroredRepeat,
+                               SENG_TextureFiltering::Linear,
+                               SENG_TextureFiltering::Nearest,
+                               SENG_TextureType::TwoD,
+                               SENG_TextureColFormat::RGB});
+
   vao.bind();
   vbo.bind();
   vbo.setData(sizeof(vertices), vertices, SENG_BufferType::StaticDraw);
-
-  vao.setAttribute(0, 3, SENG_Types::Float, false, 3 * sizeof(float),
+  vao.setAttribute(0, 3, SENG_Types::Float, false, 8 * sizeof(float),
                    (void *)0);
+  vao.setAttribute(1, 3, SENG_Types::Float, false, sizeof(float) * 8,
+                   (void *)(sizeof(float) * 3));
+  vao.setAttribute(2, 2, SENG_Types::Float, false, sizeof(float) * 8,
+                   (void *)(sizeof(float) * 6));
+
+  glActiveTexture(GL_TEXTURE0);
+  tex.bind();
+
+  glActiveTexture(GL_TEXTURE1);
+  tex2.bind();
+
+  ebo.bind();
+  ebo.setData(sizeof(indices), indices, SENG_BufferType::StaticDraw);
+
+  double count = 0.0;
 
   vao.unbind();
+  tex.unbind();
+
   while (!window.shouldClose()) {
     window.eventUpdate();
+    count += 0.01;
+    seng::renderer::clear(seng::vec4<float>{.4f, 0.3f, .2f, 1.0f});
 
-    std::cout << input.input_key_pressed(seng::input::InputKey::INPUT_KEY_ENTER)
-              << std::endl;
+    shaderprogram.bind();
 
-    seng::renderer::clear(seng::vec4<float>{.4f, .3f, .2f, 1.0f});
-    glUseProgram(shaderProgram);
     vao.bind();
-    glDrawArrays(GL_TRIANGLES, 0, 3);
+    shaderprogram.setInt("tex1", 0);
+    tex.bind();
+    shaderprogram.setInt("tex2", 1);
+    tex2.bind();
+    glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
     window.drawUpdate();
   }
 }

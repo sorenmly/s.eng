@@ -1,6 +1,5 @@
-#include "../include/seng/Logging.h"
-
 #include <iostream>
+#include <utilities/Logging.h>
 
 std::string seng::log::loglevel_to_str(LogLevel level) {
   switch (level) {

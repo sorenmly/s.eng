@@ -1,6 +1,6 @@
 #include <GL/gl.h>
-#include <Logging.h>
-#include <Renderer.h>
+#include <rendering/Renderer.h>
+#include <utilities/Logging.h>
 
 void seng::renderer::clear(seng::vec4<double> color) {
   glClearColor(color.x, color.y, color.z, color.a);
