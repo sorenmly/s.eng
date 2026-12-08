@@ -22,21 +22,22 @@ int main() {
   };
   unsigned int indices[] = {0, 1, 2, 0, 2, 3};
 
-  Shader vertex("tests/shaders/vertex.vert", SENG_ShaderType::Vertex);
-  Shader fragment("tests/shaders/fragment.frag", SENG_ShaderType::Fragment);
+  Shader vertex("../../tests/shaders/vertex.vert", SENG_ShaderType::Vertex);
+  Shader fragment("../../tests/shaders/fragment.frag",
+                  SENG_ShaderType::Fragment);
 
   ShaderProgram shaderprogram(vertex, fragment);
 
   VBO vbo;
   VAO vao;
   EBO ebo;
-  Texture tex("tests/images.jpg",
+  Texture tex("../../tests/images.jpg",
               TextureSettings{
                   SENG_TextureWrapping::MirroredRepeat,
                   SENG_TextureFiltering::Linear, SENG_TextureFiltering::Nearest,
                   SENG_TextureType::TwoD, SENG_TextureColFormat::RGB});
 
-  Texture tex2("tests/images2.png",
+  Texture tex2("../../tests/images2.png",
                TextureSettings{SENG_TextureWrapping::MirroredRepeat,
                                SENG_TextureFiltering::Linear,
                                SENG_TextureFiltering::Nearest,
