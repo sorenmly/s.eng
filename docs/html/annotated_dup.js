@@ -10,5 +10,17 @@ var annotated_dup =
       [ "window", "classseng_1_1window.html", "classseng_1_1window" ]
     ] ],
     [ "Buffer", "classBuffer.html", "classBuffer" ],
+<<<<<<< HEAD
+=======
+    [ "EBO", "classEBO.html", "classEBO" ],
+    [ "Shader", "classShader.html", "classShader" ],
+    [ "ShaderProgram", "classShaderProgram.html", "classShaderProgram" ],
+    [ "stbi_info_res", "structstbi__info__res.html", null ],
+    [ "stbi_io_callbacks", "structstbi__io__callbacks.html", null ],
+    [ "Texture", "classTexture.html", "classTexture" ],
+    [ "TextureBindingGuard", "classTextureBindingGuard.html", "classTextureBindingGuard" ],
+    [ "TextureSettings", "structTextureSettings.html", null ],
+    [ "VAO", "classVAO.html", "classVAO" ],
+>>>>>>> feature/renderer
     [ "VBO", "classVBO.html", "classVBO" ]
 ];

@@ -1,0 +1,68 @@
+\doxysection{Texture\+Binding\+Guard Class Reference}
+\hypertarget{classTextureBindingGuard}{}\label{classTextureBindingGuard}\index{TextureBindingGuard@{TextureBindingGuard}}
+
+
+RAII guard that temporarily changes the binding of a texture.  
+
+
+
+
+{\ttfamily \#include $<$Texture.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classTextureBindingGuard_ab9e4fb865982d696bad2c363f188036d}{Texture\+Binding\+Guard}} (int target)
+\begin{DoxyCompactList}\small\item\em Saves the current texture binding for the given target. \end{DoxyCompactList}\item 
+\Hypertarget{classTextureBindingGuard_a703d9dada050edb812356766f2833ff1}\label{classTextureBindingGuard_a703d9dada050edb812356766f2833ff1} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Texture\+Binding\+Guard} ()
+\begin{DoxyCompactList}\small\item\em Restores the previously saved texture binding. \end{DoxyCompactList}\item 
+\Hypertarget{classTextureBindingGuard_ab91c884adf169d111562cb0082072b22}\label{classTextureBindingGuard_ab91c884adf169d111562cb0082072b22} 
+{\bfseries Texture\+Binding\+Guard} (const \mbox{\hyperlink{classTextureBindingGuard}{Texture\+Binding\+Guard}} \&)=delete
+\item 
+\Hypertarget{classTextureBindingGuard_a90b47c5f4cde785a580cc45bfac14f0f}\label{classTextureBindingGuard_a90b47c5f4cde785a580cc45bfac14f0f} 
+\mbox{\hyperlink{classTextureBindingGuard}{Texture\+Binding\+Guard}} \& {\bfseries operator=} (const \mbox{\hyperlink{classTextureBindingGuard}{Texture\+Binding\+Guard}} \&)=delete
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+RAII guard that temporarily changes the binding of a texture. 
+
+Saves the currently bound texture for the specified target when constructed. When the guard is destroyed, the previous binding is restored automatically.
+
+This is useful when performing operations that require a texture to be bound, without permanently modifying the Open\+GL binding state.
+
+\begin{DoxyNote}{Note}
+The binding is saved for the currently active texture unit. 
+
+An active and valid Open\+GL context must exist during the guard\textquotesingle{}s lifetime.
+\end{DoxyNote}
+\begin{DoxyWarning}{Warning}
+This class is specific to texture bindings. Other Open\+GL objects may have different state-\/management semantics. 
+\end{DoxyWarning}
+
+
+\label{doc-constructors}
+\Hypertarget{classTextureBindingGuard_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classTextureBindingGuard_ab9e4fb865982d696bad2c363f188036d}\index{TextureBindingGuard@{TextureBindingGuard}!TextureBindingGuard@{TextureBindingGuard}}
+\index{TextureBindingGuard@{TextureBindingGuard}!TextureBindingGuard@{TextureBindingGuard}}
+\doxysubsubsection{\texorpdfstring{TextureBindingGuard()}{TextureBindingGuard()}}
+{\footnotesize\ttfamily \label{classTextureBindingGuard_ab9e4fb865982d696bad2c363f188036d} 
+Texture\+Binding\+Guard\+::\+Texture\+Binding\+Guard (\begin{DoxyParamCaption}\item[{int}]{target}{}\end{DoxyParamCaption})}
+
+
+
+Saves the current texture binding for the given target. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em target} & Open\+GL texture target (e.\+g. GL\+\_\+\+TEXTURE\+\_\+1D, GL\+\_\+\+TEXTURE\+\_\+2D or GL\+\_\+\+TEXTURE\+\_\+3D). \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/src/rendering/Texture.\+h\item 
+engine/src/rendering/Texture.\+cpp\end{DoxyCompactItemize}

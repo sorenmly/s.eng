@@ -1,9 +1,16 @@
 var indexSectionsWithContent =
 {
+<<<<<<< HEAD
   0: "abcdegilmnorsvwxyz~",
   1: "bilrvw",
   2: "bcdegilmnosvw~",
   3: "aixyz",
+=======
+  0: "abcdegilmnorstuvwxyz~",
+  1: "beilrstvw",
+  2: "bcdegilmnostuvw~",
+  3: "amxyz",
+>>>>>>> feature/renderer
   4: "acgsw"
 };
 

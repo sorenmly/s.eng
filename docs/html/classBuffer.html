@@ -104,7 +104,12 @@ Inheritance diagram for Buffer:</div>
  <div class="center">
   <img src="classBuffer.png" usemap="#Buffer_map" alt=""/>
   <map id="Buffer_map" name="Buffer_map">
+<<<<<<< HEAD
 <area href="classVBO.html" title="Represents an OpenGL Vertex Buffer Object." alt="VBO" shape="rect" coords="0,56,47,80"/>
+=======
+<area href="classEBO.html" alt="EBO" shape="rect" coords="0,56,47,80"/>
+<area href="classVBO.html" title="Represents an OpenGL Vertex Buffer Object." alt="VBO" shape="rect" coords="57,56,104,80"/>
+>>>>>>> feature/renderer
   </map>
 </div></div>
 <table class="memberdecls">
@@ -120,6 +125,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a7e1968d0cd842d427ce9e6c1df47a9e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deleted copy constructor.  <br /></td></tr>
 <tr class="memitem:ae8ad38bd6207801957c6d2ce5364c819" id="r_ae8ad38bd6207801957c6d2ce5364c819"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classBuffer.html">Buffer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae8ad38bd6207801957c6d2ce5364c819">operator=</a> (const <a class="el" href="classBuffer.html">Buffer</a> &amp;other)=delete</td></tr>
 <tr class="memdesc:ae8ad38bd6207801957c6d2ce5364c819"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deleted copy assignment operator.  <br /></td></tr>
+<<<<<<< HEAD
 <tr class="memitem:aca41f42f665cd786b28b17addb2c738e" id="r_aca41f42f665cd786b28b17addb2c738e"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca41f42f665cd786b28b17addb2c738e">~Buffer</a> ()=0</td></tr>
 <tr class="memdesc:aca41f42f665cd786b28b17addb2c738e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -128,6 +134,16 @@ Protected Attributes</h2></td></tr>
 <tr class="memitem:a6b1dd0a05b24d4668973df226842326f" id="r_a6b1dd0a05b24d4668973df226842326f"><td class="memItemLeft" align="right" valign="top"><a id="a6b1dd0a05b24d4668973df226842326f" name="a6b1dd0a05b24d4668973df226842326f"></a>
 unsigned int&#160;</td><td class="memItemRight" valign="bottom"><b>id</b></td></tr>
 <tr class="memdesc:a6b1dd0a05b24d4668973df226842326f"><td class="mdescLeft">&#160;</td><td class="mdescRight">OpenGL identifier associated with this buffer object. <br /></td></tr>
+=======
+<tr class="memitem:a5ea95c17afde486f409c4fe5d61f7296" id="r_a5ea95c17afde486f409c4fe5d61f7296"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ea95c17afde486f409c4fe5d61f7296">~Buffer</a> ()=0</td></tr>
+<tr class="memdesc:a5ea95c17afde486f409c4fe5d61f7296"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected Attributes</h2></td></tr>
+<tr class="memitem:ad4b640429f93e58e032b796f43fcac95" id="r_ad4b640429f93e58e032b796f43fcac95"><td class="memItemLeft" align="right" valign="top"><a id="ad4b640429f93e58e032b796f43fcac95" name="ad4b640429f93e58e032b796f43fcac95"></a>
+unsigned int&#160;</td><td class="memItemRight" valign="bottom"><b>m_ID</b></td></tr>
+<tr class="memdesc:ad4b640429f93e58e032b796f43fcac95"><td class="mdescLeft">&#160;</td><td class="mdescRight">OpenGL identifier associated with this buffer object. <br /></td></tr>
+>>>>>>> feature/renderer
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Abstract base class for GPU buffer objects. </p>
@@ -197,8 +213,13 @@ unsigned int&#160;</td><td class="memItemRight" valign="bottom"><b>id</b></td></
 
 </div>
 </div>
+<<<<<<< HEAD
 <a id="aca41f42f665cd786b28b17addb2c738e" name="aca41f42f665cd786b28b17addb2c738e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aca41f42f665cd786b28b17addb2c738e">&#9670;&#160;</a></span>~Buffer()</h2>
+=======
+<a id="a5ea95c17afde486f409c4fe5d61f7296" name="a5ea95c17afde486f409c4fe5d61f7296"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ea95c17afde486f409c4fe5d61f7296">&#9670;&#160;</a></span>~Buffer()</h2>
+>>>>>>> feature/renderer
 
 <div class="memitem">
 <div class="memproto">
@@ -207,7 +228,11 @@ unsigned int&#160;</td><td class="memItemRight" valign="bottom"><b>id</b></td></
   <td class="mlabels-left">
       <table class="memname">
         <tr>
+<<<<<<< HEAD
           <td class="memname">virtual Buffer::~Buffer </td>
+=======
+          <td class="memname">Buffer::~Buffer </td>
+>>>>>>> feature/renderer
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -215,7 +240,11 @@ unsigned int&#160;</td><td class="memItemRight" valign="bottom"><b>id</b></td></
       </table>
   </td>
   <td class="mlabels-right">
+<<<<<<< HEAD
 <span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+=======
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel default">default</span></span>  </td>
+>>>>>>> feature/renderer
   </tr>
 </table>
 </div><div class="memdoc">
@@ -252,7 +281,11 @@ unsigned int&#160;</td><td class="memItemRight" valign="bottom"><b>id</b></td></
 <p>Binds this buffer to the appropriate graphics API target. </p>
 <p>Must be implemented by derived classes. </p>
 
+<<<<<<< HEAD
 <p>Implemented in <a class="el" href="classVBO.html#a63c913f623e45e6e7c03506a6705ea21">VBO</a>.</p>
+=======
+<p>Implemented in <a class="el" href="classEBO.html#a0fc0d95ce8b37f98a256f4dd8581c33f">EBO</a>, and <a class="el" href="classVBO.html#a63c913f623e45e6e7c03506a6705ea21">VBO</a>.</p>
+>>>>>>> feature/renderer
 
 </div>
 </div>
@@ -335,12 +368,22 @@ unsigned int&#160;</td><td class="memItemRight" valign="bottom"><b>id</b></td></
 </dl>
 <dl class="section note"><dt>Note</dt><dd>The interpretation of the data and the underlying GPU operations depend on the concrete buffer implementation. </dd></dl>
 
+<<<<<<< HEAD
 <p>Implemented in <a class="el" href="classVBO.html#a6239d35d0cea803c4e056a2d20f64981">VBO</a>.</p>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
 <li>engine/src/Renderer/<a class="el" href="Buffer_8h_source.html">Buffer.h</a></li>
+=======
+<p>Implemented in <a class="el" href="classEBO.html#a08b67d320681ca6f85dfc06bd1a40806">EBO</a>, and <a class="el" href="classVBO.html#a6239d35d0cea803c4e056a2d20f64981">VBO</a>.</p>
+
+</div>
+</div>
+<hr/>The documentation for this class was generated from the following files:<ul>
+<li>engine/src/rendering/<a class="el" href="Buffer_8h_source.html">Buffer.h</a></li>
+<li>engine/src/rendering/<b>Buffer.cpp</b></li>
+>>>>>>> feature/renderer
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

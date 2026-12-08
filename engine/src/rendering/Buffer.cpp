@@ -34,6 +34,8 @@ GLenum toGLType(SENG_Types type) {
   case SENG_Types::Int:
     return GL_INT;
   }
+
+  return GL_FLOAT;
 }
 
 Buffer::~Buffer() = default;
@@ -41,12 +43,12 @@ Buffer::~Buffer() = default;
 /* vbo */
 
 VBO::VBO() {
-  glGenBuffers(1, &id);
+  glGenBuffers(1, &m_ID);
   SENG_GL_CHECK();
 }
 
 void VBO::bind() {
-  glBindBuffer(GL_ARRAY_BUFFER, id);
+  glBindBuffer(GL_ARRAY_BUFFER, m_ID);
   SENG_GL_CHECK();
 }
 
@@ -56,12 +58,23 @@ void VBO::setData(size_t size, const void *data, SENG_BufferType btype) {
 }
 
 /* raii */
-VBO::~VBO() { glDeleteBuffers(1, &id); }
+VBO::~VBO() { glDeleteBuffers(1, &m_ID); }
+
+/* ebo */
+EBO::EBO() { glGenBuffers(1, &m_ID); }
+
+void EBO::bind() { glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, m_ID); }
+
+void EBO::setData(size_t size, const void *data, SENG_BufferType btype) {
+  glBufferData(GL_ELEMENT_ARRAY_BUFFER, size, data, toGLBufferType(btype));
+}
+
+EBO::~EBO() { glDeleteBuffers(1, &m_ID); }
 
 /* vao */
-VAO::VAO() { glGenVertexArrays(1, &id); }
+VAO::VAO() { glGenVertexArrays(1, &m_ID); }
 
-void VAO::bind() { glBindVertexArray(id); }
+void VAO::bind() { glBindVertexArray(m_ID); }
 
 void VAO::unbind() { glBindVertexArray(0); }
 
@@ -72,4 +85,6 @@ void VAO::setAttribute(unsigned int index, int attrib_size, SENG_Types type,
   glEnableVertexAttribArray(index);
 }
 
-VAO::~VAO() { glDeleteVertexArrays(1, &id); }
+/* raii */
+
+VAO::~VAO() { glDeleteVertexArrays(1, &m_ID); }

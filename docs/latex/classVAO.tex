@@ -1,0 +1,130 @@
+\doxysection{VAO Class Reference}
+\hypertarget{classVAO}{}\label{classVAO}\index{VAO@{VAO}}
+
+
+Wrapper for the Vertex Array Object in Open\+GL.  
+
+
+
+
+{\ttfamily \#include $<$Buffer.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classVAO_a3b2ec9574d0aa9e86e5288095f58097e}{VAO}} ()
+\begin{DoxyCompactList}\small\item\em Generates the \doxylink{classVAO}{VAO} as a resource in GPU and stores its Id in the "{}id"{} variable from the class. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classVAO_a8bb39e6aaadaa0204b0ccf910cf9500a}{bind}} ()
+\begin{DoxyCompactList}\small\item\em Binds the current Vertex Array Object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classVAO_ae0dd0f47ab7c5a34a14497c0b7b6b3c6}{set\+Attribute}} (unsigned int index, int attrib\+\_\+size, SENG\+\_\+\+Types type, bool is\+\_\+normalized, int stride, const void \texorpdfstring{$\ast$}{*}pointer)
+\begin{DoxyCompactList}\small\item\em Sends to the current Vertex \doxylink{classShader}{Shader} in the program an array of elements you define. The way the stride and how the data is organized in the code is defined in this function too! \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classVAO_ae96e88a466b44d968315b5dc1f612946}{unbind}} ()
+\begin{DoxyCompactList}\small\item\em Unbinds the current \doxylink{classVAO}{VAO}. \end{DoxyCompactList}\item 
+\Hypertarget{classVAO_a71b307c384a3864a041b236ca4f85cd7}\label{classVAO_a71b307c384a3864a041b236ca4f85cd7} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+VAO} ()
+\begin{DoxyCompactList}\small\item\em Deletes the \doxylink{classVAO}{VAO}. \end{DoxyCompactList}\item 
+\Hypertarget{classVAO_acc9dd2cf4f10cc2fd2d8570d6da3eb83}\label{classVAO_acc9dd2cf4f10cc2fd2d8570d6da3eb83} 
+{\bfseries VAO} (const \mbox{\hyperlink{classVAO}{VAO}} \&other)=delete
+\begin{DoxyCompactList}\small\item\em Copy constructor deleted to garantee RAII and prevent possible double-\/free. \end{DoxyCompactList}\item 
+\Hypertarget{classVAO_a05afc8f6319ffe87ce3ef0e224b3a7a6}\label{classVAO_a05afc8f6319ffe87ce3ef0e224b3a7a6} 
+\mbox{\hyperlink{classVAO}{VAO}} \& {\bfseries operator=} (const \mbox{\hyperlink{classVAO}{VAO}} \&other)=delete
+\begin{DoxyCompactList}\small\item\em Operator "{}="{} deleted to garantee RAII and prevent possible double-\/free. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classVAO_a8403b084537d7356a8636f046392c552}\label{classVAO_a8403b084537d7356a8636f046392c552} 
+unsigned int {\bfseries m\+\_\+\+ID}
+\begin{DoxyCompactList}\small\item\em Id for Open\+GL to referencee the \doxylink{classVAO}{VAO}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Wrapper for the Vertex Array Object in Open\+GL. 
+
+Has functions, like \doxylink{classVAO_a8bb39e6aaadaa0204b0ccf910cf9500a}{bind()} and \doxylink{classVAO_ae0dd0f47ab7c5a34a14497c0b7b6b3c6}{set\+Attribute()} to help handling Open\+GL\textquotesingle{}s \doxylink{classVAO}{VAO}\textquotesingle{}s with RAII.
+
+\begin{DoxyNote}{Note}
+As mentioned above "{}\mbox{[}...\mbox{]} with RAII"{}, you can\textquotesingle{}t copy this class nor assign one to another to prevent shallow copy and a possible double-\/free. 
+\end{DoxyNote}
+
+
+\label{doc-constructors}
+\Hypertarget{classVAO_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classVAO_a3b2ec9574d0aa9e86e5288095f58097e}\index{VAO@{VAO}!VAO@{VAO}}
+\index{VAO@{VAO}!VAO@{VAO}}
+\doxysubsubsection{\texorpdfstring{VAO()}{VAO()}}
+{\footnotesize\ttfamily \label{classVAO_a3b2ec9574d0aa9e86e5288095f58097e} 
+VAO\+::\+VAO (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Generates the \doxylink{classVAO}{VAO} as a resource in GPU and stores its Id in the "{}id"{} variable from the class. 
+
+\begin{DoxyNote}{Note}
+Wrapper to "{}gl\+Gen\+Vertex\+Arrays()"{} 
+\end{DoxyNote}
+
+
+\label{doc-func-members}
+\Hypertarget{classVAO_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classVAO_a8bb39e6aaadaa0204b0ccf910cf9500a}\index{VAO@{VAO}!bind@{bind}}
+\index{bind@{bind}!VAO@{VAO}}
+\doxysubsubsection{\texorpdfstring{bind()}{bind()}}
+{\footnotesize\ttfamily \label{classVAO_a8bb39e6aaadaa0204b0ccf910cf9500a} 
+void VAO\+::bind (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Binds the current Vertex Array Object. 
+
+\begin{DoxyNote}{Note}
+Wrapper to "{}gl\+Bind\+Vertex\+Array()"{} 
+\end{DoxyNote}
+\Hypertarget{classVAO_ae0dd0f47ab7c5a34a14497c0b7b6b3c6}\index{VAO@{VAO}!setAttribute@{setAttribute}}
+\index{setAttribute@{setAttribute}!VAO@{VAO}}
+\doxysubsubsection{\texorpdfstring{setAttribute()}{setAttribute()}}
+{\footnotesize\ttfamily \label{classVAO_ae0dd0f47ab7c5a34a14497c0b7b6b3c6} 
+void VAO\+::set\+Attribute (\begin{DoxyParamCaption}\item[{unsigned int}]{index}{, }\item[{int}]{attrib\+\_\+size}{, }\item[{SENG\+\_\+\+Types}]{type}{, }\item[{bool}]{is\+\_\+normalized}{, }\item[{int}]{stride}{, }\item[{const void \texorpdfstring{$\ast$}{*}}]{pointer}{}\end{DoxyParamCaption})}
+
+
+
+Sends to the current Vertex \doxylink{classShader}{Shader} in the program an array of elements you define. The way the stride and how the data is organized in the code is defined in this function too! 
+
+
+\begin{DoxyParams}{Parameters}
+{\em index} & The index (location) of the attribute in vertex shader. \\
+\hline
+{\em attrib\+\_\+size} & The size of the attribute, in dimensions (like vectors). Can be from 1 to 4 (representing each vec dimension)\\
+\hline
+{\em type} & The value type described as SENG\+\_\+\+Types. \\
+\hline
+{\em is\+\_\+normalized} & If the data is mathematicaly normalized. \\
+\hline
+{\em stride} & The size of the stride (size of one vertex attribute so Open\+GL can jump to the other correctly). \\
+\hline
+{\em pointer} & Specifies the offset of the first component.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Note}
+Custom Wrapper to "{}gl\+Vertex\+Attrib\+Pointer()"{}, including "{}gl\+Enable\+Vertex\+Attrib\+Array()"{} 
+\end{DoxyNote}
+\Hypertarget{classVAO_ae96e88a466b44d968315b5dc1f612946}\index{VAO@{VAO}!unbind@{unbind}}
+\index{unbind@{unbind}!VAO@{VAO}}
+\doxysubsubsection{\texorpdfstring{unbind()}{unbind()}}
+{\footnotesize\ttfamily \label{classVAO_ae96e88a466b44d968315b5dc1f612946} 
+void VAO\+::unbind (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Unbinds the current \doxylink{classVAO}{VAO}. 
+
+\begin{DoxyNote}{Note}
+Wrapper to "{}gl\+Bind\+Vertex\+Array(0)"{} 
+\end{DoxyNote}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/src/rendering/Buffer.\+h\item 
+engine/src/rendering/Buffer.\+cpp\end{DoxyCompactItemize}

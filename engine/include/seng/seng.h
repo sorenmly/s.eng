@@ -1,6 +1,6 @@
 #pragma once
-#include "Inputs.h"
-#include "Logging.h"
-#include "Renderer.h"
-#include "Util.h"
-#include "Window.h"
+#include <core/Input.h>
+#include <core/Window.h>
+#include <rendering/Renderer.h>
+#include <utilities/Logging.h>
+#include <utilities/Util.h>

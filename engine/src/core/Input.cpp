@@ -1,9 +1,6 @@
-
-
-#include "Inputs.h"
-#include "Window.h"
-
 #include <GLFW/glfw3.h>
+#include <core/Input.h>
+#include <core/Window.h>
 
 #include <unordered_map>
 

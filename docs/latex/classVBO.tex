@@ -26,10 +26,15 @@ virtual void \mbox{\hyperlink{classVBO_a6239d35d0cea803c4e056a2d20f64981}{set\+D
 \begin{DoxyCompactList}\small\item\em Uploads vertex data to the GPU. \end{DoxyCompactList}\item 
 \mbox{\hyperlink{classVBO_a6d82cd3fd1e4336e4d1afe81cde8d808}{VBO}} (const \mbox{\hyperlink{classVBO}{VBO}} \&other)=delete
 \begin{DoxyCompactList}\small\item\em Deleted copy constructor. \end{DoxyCompactList}\item 
+<<<<<<< HEAD
 bool \mbox{\hyperlink{classVBO_aed7160a96e5c510cbc4d8ad4869bce83}{operator=}} (const \mbox{\hyperlink{classVBO}{VBO}} \&other)=delete
 \begin{DoxyCompactList}\small\item\em Deleted copy assignment operator. \end{DoxyCompactList}\item 
 virtual \mbox{\hyperlink{classVBO_a3b1d76f875e2e49caa2631132480416b}{\texorpdfstring{$\sim$}{\string~}\+VBO}} ()=0
 \begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+=======
+\mbox{\hyperlink{classVBO_aa1f948bfcd73951c3a8369f5443f4678}{\texorpdfstring{$\sim$}{\string~}\+VBO}} ()
+\begin{DoxyCompactList}\small\item\em Deletes the \doxylink{classVBO}{VBO}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+>>>>>>> feature/renderer
 \doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classBuffer}{Buffer}}}
 \begin{DoxyCompactItemize}
 \item 
@@ -39,13 +44,21 @@ virtual \mbox{\hyperlink{classVBO_a3b1d76f875e2e49caa2631132480416b}{\texorpdfst
 \begin{DoxyCompactList}\small\item\em Deleted copy constructor. \end{DoxyCompactList}\item 
 \mbox{\hyperlink{classBuffer}{Buffer}} \& \mbox{\hyperlink{classBuffer_ae8ad38bd6207801957c6d2ce5364c819}{operator=}} (const \mbox{\hyperlink{classBuffer}{Buffer}} \&other)=delete
 \begin{DoxyCompactList}\small\item\em Deleted copy assignment operator. \end{DoxyCompactList}\item 
+<<<<<<< HEAD
 virtual \mbox{\hyperlink{classBuffer_aca41f42f665cd786b28b17addb2c738e}{\texorpdfstring{$\sim$}{\string~}\+Buffer}} ()=0
+=======
+virtual \mbox{\hyperlink{classBuffer_a5ea95c17afde486f409c4fe5d61f7296}{\texorpdfstring{$\sim$}{\string~}\+Buffer}} ()=0
+>>>>>>> feature/renderer
 \begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Additional Inherited Members}
 \doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{classBuffer}{Buffer}}}
 \begin{DoxyCompactItemize}
 \item 
+<<<<<<< HEAD
 unsigned int {\bfseries id}
+=======
+unsigned int {\bfseries m\+\_\+\+ID}
+>>>>>>> feature/renderer
 \begin{DoxyCompactList}\small\item\em Open\+GL identifier associated with this buffer object. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
@@ -74,7 +87,16 @@ VBO\+::\+VBO (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
 
 Constructs a \doxylink{classVBO}{VBO} instance. 
 
+<<<<<<< HEAD
 GPU resource initialization is handled by the implementation. \Hypertarget{classVBO_a6d82cd3fd1e4336e4d1afe81cde8d808}\index{VBO@{VBO}!VBO@{VBO}}
+=======
+GPU resource initialization is handled by the implementation.
+
+\begin{DoxyNote}{Note}
+Wrapper to "{}gl\+Gen\+Buffers()"{} 
+\end{DoxyNote}
+\Hypertarget{classVBO_a6d82cd3fd1e4336e4d1afe81cde8d808}\index{VBO@{VBO}!VBO@{VBO}}
+>>>>>>> feature/renderer
 \index{VBO@{VBO}!VBO@{VBO}}
 \doxysubsubsection{\texorpdfstring{VBO()}{VBO()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
 {\footnotesize\ttfamily \label{classVBO_a6d82cd3fd1e4336e4d1afe81cde8d808} 
@@ -91,6 +113,7 @@ Prevents copying of \doxylink{classVBO}{VBO} instances.
 {\em other} & \doxylink{classVBO}{VBO} instance to copy. \\
 \hline
 \end{DoxyParams}
+<<<<<<< HEAD
 \Hypertarget{classVBO_a3b1d76f875e2e49caa2631132480416b}\index{VBO@{VBO}!````~VBO@{\texorpdfstring{$\sim$}{\string~}VBO}}
 \index{````~VBO@{\texorpdfstring{$\sim$}{\string~}VBO}!VBO@{VBO}}
 \doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}VBO()}{\string~VBO()}}
@@ -100,6 +123,17 @@ VBO\+::\texorpdfstring{$\sim$}{\string~}\+VBO (\begin{DoxyParamCaption}{}{}\end{
 
 
 Virtual destructor. 
+=======
+\Hypertarget{classVBO_aa1f948bfcd73951c3a8369f5443f4678}\index{VBO@{VBO}!````~VBO@{\texorpdfstring{$\sim$}{\string~}VBO}}
+\index{````~VBO@{\texorpdfstring{$\sim$}{\string~}VBO}!VBO@{VBO}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}VBO()}{\string~VBO()}}
+{\footnotesize\ttfamily \label{classVBO_aa1f948bfcd73951c3a8369f5443f4678} 
+VBO\+::\texorpdfstring{$\sim$}{\string~}\+VBO (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Deletes the \doxylink{classVBO}{VBO}. 
+>>>>>>> feature/renderer
 
 Ensures proper cleanup when destroying \doxylink{classVBO}{VBO} instances through a base \doxylink{classBuffer}{Buffer} pointer. 
 
@@ -116,6 +150,7 @@ void VBO\+::bind (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3
 
 Binds this \doxylink{classVBO}{VBO} as the active vertex buffer. 
 
+<<<<<<< HEAD
 Makes this buffer available for subsequent vertex buffer operations within the current Open\+GL context. 
 
 Implements \mbox{\hyperlink{classBuffer_a0778d71a0805307d1bf2da125e02052f}{Buffer}}.
@@ -140,6 +175,17 @@ Prevents assignment between \doxylink{classVBO}{VBO} instances.
 \begin{DoxyReturn}{Returns}
 Not applicable. 
 \end{DoxyReturn}
+=======
+Makes this buffer available for subsequent vertex buffer operations within the current Open\+GL context.
+
+\begin{DoxyNote}{Note}
+Wrapper to "{}gl\+Bind\+Buffers()"{} 
+\end{DoxyNote}
+
+
+Implements \mbox{\hyperlink{classBuffer_a0778d71a0805307d1bf2da125e02052f}{Buffer}}.
+
+>>>>>>> feature/renderer
 \Hypertarget{classVBO_a6239d35d0cea803c4e056a2d20f64981}\index{VBO@{VBO}!setData@{setData}}
 \index{setData@{setData}!VBO@{VBO}}
 \doxysubsubsection{\texorpdfstring{setData()}{setData()}}
@@ -162,7 +208,13 @@ Transfers the specified data to the \doxylink{classVBO}{VBO} using the requested
 \hline
 \end{DoxyParams}
 \begin{DoxyNote}{Note}
+<<<<<<< HEAD
 The buffer usage pattern influences how the graphics driver may optimize memory allocation and data access. 
+=======
+The buffer usage pattern influences how the graphics driver may optimize memory allocation and data access. Although it\textquotesingle{}s not a obligation measure under the hood.
+
+Wrapper to "{}gl\+Buffer\+Data()"{} 
+>>>>>>> feature/renderer
 \end{DoxyNote}
 
 
@@ -172,5 +224,10 @@ Implements \mbox{\hyperlink{classBuffer_a8c2897c184b255ba4e08448aba042eb4}{Buffe
 
 The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
 \item 
+<<<<<<< HEAD
 engine/src/\+Renderer/Buffer.\+h\item 
 engine/src/\+Renderer/Buffer.\+cpp\end{DoxyCompactItemize}
+=======
+engine/src/rendering/Buffer.\+h\item 
+engine/src/rendering/Buffer.\+cpp\end{DoxyCompactItemize}
+>>>>>>> feature/renderer

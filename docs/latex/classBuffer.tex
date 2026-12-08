@@ -28,13 +28,22 @@ virtual void \mbox{\hyperlink{classBuffer_a8c2897c184b255ba4e08448aba042eb4}{set
 \begin{DoxyCompactList}\small\item\em Deleted copy constructor. \end{DoxyCompactList}\item 
 \mbox{\hyperlink{classBuffer}{Buffer}} \& \mbox{\hyperlink{classBuffer_ae8ad38bd6207801957c6d2ce5364c819}{operator=}} (const \mbox{\hyperlink{classBuffer}{Buffer}} \&other)=delete
 \begin{DoxyCompactList}\small\item\em Deleted copy assignment operator. \end{DoxyCompactList}\item 
+<<<<<<< HEAD
 virtual \mbox{\hyperlink{classBuffer_aca41f42f665cd786b28b17addb2c738e}{\texorpdfstring{$\sim$}{\string~}\+Buffer}} ()=0
+=======
+virtual \mbox{\hyperlink{classBuffer_a5ea95c17afde486f409c4fe5d61f7296}{\texorpdfstring{$\sim$}{\string~}\+Buffer}} ()=0
+>>>>>>> feature/renderer
 \begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Protected Attributes}
 \begin{DoxyCompactItemize}
 \item 
+<<<<<<< HEAD
 \Hypertarget{classBuffer_a6b1dd0a05b24d4668973df226842326f}\label{classBuffer_a6b1dd0a05b24d4668973df226842326f} 
 unsigned int {\bfseries id}
+=======
+\Hypertarget{classBuffer_ad4b640429f93e58e032b796f43fcac95}\label{classBuffer_ad4b640429f93e58e032b796f43fcac95} 
+unsigned int {\bfseries m\+\_\+\+ID}
+>>>>>>> feature/renderer
 \begin{DoxyCompactList}\small\item\em Open\+GL identifier associated with this buffer object. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
@@ -80,11 +89,19 @@ Prevents copying of buffer objects and potential duplication of GPU resource own
 {\em other} & \doxylink{classBuffer}{Buffer} instance to copy. \\
 \hline
 \end{DoxyParams}
+<<<<<<< HEAD
 \Hypertarget{classBuffer_aca41f42f665cd786b28b17addb2c738e}\index{Buffer@{Buffer}!````~Buffer@{\texorpdfstring{$\sim$}{\string~}Buffer}}
 \index{````~Buffer@{\texorpdfstring{$\sim$}{\string~}Buffer}!Buffer@{Buffer}}
 \doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Buffer()}{\string~Buffer()}}
 {\footnotesize\ttfamily \label{classBuffer_aca41f42f665cd786b28b17addb2c738e} 
 virtual Buffer\+::\texorpdfstring{$\sim$}{\string~}\+Buffer (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+=======
+\Hypertarget{classBuffer_a5ea95c17afde486f409c4fe5d61f7296}\index{Buffer@{Buffer}!````~Buffer@{\texorpdfstring{$\sim$}{\string~}Buffer}}
+\index{````~Buffer@{\texorpdfstring{$\sim$}{\string~}Buffer}!Buffer@{Buffer}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Buffer()}{\string~Buffer()}}
+{\footnotesize\ttfamily \label{classBuffer_a5ea95c17afde486f409c4fe5d61f7296} 
+Buffer\+::\texorpdfstring{$\sim$}{\string~}\+Buffer (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}, {\ttfamily [default]}}
+>>>>>>> feature/renderer
 
 
 
@@ -107,7 +124,11 @@ Binds this buffer to the appropriate graphics API target.
 
 Must be implemented by derived classes. 
 
+<<<<<<< HEAD
 Implemented in \mbox{\hyperlink{classVBO_a63c913f623e45e6e7c03506a6705ea21}{VBO}}.
+=======
+Implemented in \mbox{\hyperlink{classEBO_a0fc0d95ce8b37f98a256f4dd8581c33f}{EBO}}, and \mbox{\hyperlink{classVBO_a63c913f623e45e6e7c03506a6705ea21}{VBO}}.
+>>>>>>> feature/renderer
 
 \Hypertarget{classBuffer_ae8ad38bd6207801957c6d2ce5364c819}\index{Buffer@{Buffer}!operator=@{operator=}}
 \index{operator=@{operator=}!Buffer@{Buffer}}
@@ -155,6 +176,7 @@ The interpretation of the data and the underlying GPU operations depend on the c
 \end{DoxyNote}
 
 
+<<<<<<< HEAD
 Implemented in \mbox{\hyperlink{classVBO_a6239d35d0cea803c4e056a2d20f64981}{VBO}}.
 
 
@@ -162,3 +184,13 @@ Implemented in \mbox{\hyperlink{classVBO_a6239d35d0cea803c4e056a2d20f64981}{VBO}
 The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
 \item 
 engine/src/\+Renderer/Buffer.\+h\end{DoxyCompactItemize}
+=======
+Implemented in \mbox{\hyperlink{classEBO_a08b67d320681ca6f85dfc06bd1a40806}{EBO}}, and \mbox{\hyperlink{classVBO_a6239d35d0cea803c4e056a2d20f64981}{VBO}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/src/rendering/Buffer.\+h\item 
+engine/src/rendering/Buffer.\+cpp\end{DoxyCompactItemize}
+>>>>>>> feature/renderer

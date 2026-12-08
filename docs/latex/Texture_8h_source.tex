@@ -1,0 +1,72 @@
+\doxysection{Texture.\+h}
+\hypertarget{Texture_8h_source}{}\label{Texture_8h_source}\index{engine/src/rendering/Texture.h@{engine/src/rendering/Texture.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{keyword}{enum\ class}\ SENG\_TextureWrapping\ \{}
+\DoxyCodeLine{00004\ \ \ Repeat,}
+\DoxyCodeLine{00005\ \ \ MirroredRepeat,}
+\DoxyCodeLine{00006\ \ \ ClampToEdge,}
+\DoxyCodeLine{00007\ \ \ ClampToBorder}
+\DoxyCodeLine{00008\ \};}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{enum\ class}\ SENG\_TextureFiltering\ \{}
+\DoxyCodeLine{00011\ \ \ Nearest,}
+\DoxyCodeLine{00012\ \ \ Linear,}
+\DoxyCodeLine{00013\ \ \ MipmapNearest,}
+\DoxyCodeLine{00014\ \ \ MipmapLinear}
+\DoxyCodeLine{00015\ \};}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{enum\ class}\ SENG\_TextureType\ \{\ OneD,\ TwoD,\ ThreeD\ \};}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{enum\ class}\ SENG\_TextureColFormat\ \{\ RGB,\ RGBA\ \};}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structTextureSettings}{TextureSettings}}\ \{}
+\DoxyCodeLine{00022\ \ \ SENG\_TextureWrapping\ wrapping;}
+\DoxyCodeLine{00023\ \ \ SENG\_TextureFiltering\ min\_filtering;}
+\DoxyCodeLine{00024\ \ \ SENG\_TextureFiltering\ max\_filtering;}
+\DoxyCodeLine{00025\ \ \ SENG\_TextureType\ type;}
+\DoxyCodeLine{00026\ \ \ SENG\_TextureColFormat\ colformat;}
+\DoxyCodeLine{00027\ \};}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00039\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classTexture_a4982622ddb7a07eaa917981cc512264d}{Texture}}\ \{}
+\DoxyCodeLine{00040\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00041\ \ \ \textcolor{keywordtype}{int}\ m\_Width,\ m\_Height,\ m\_Channels;}
+\DoxyCodeLine{00042\ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ m\_ID;}
+\DoxyCodeLine{00043\ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ *m\_Data;}
+\DoxyCodeLine{00044\ \ \ \mbox{\hyperlink{structTextureSettings}{TextureSettings}}\ m\_Settings;}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00053\ \ \ \textcolor{keywordtype}{void}\ make();}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00067\ \ \ \mbox{\hyperlink{classTexture_a4982622ddb7a07eaa917981cc512264d}{Texture}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *path,\ \mbox{\hyperlink{structTextureSettings}{TextureSettings}}\ settings);}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00074\ \ \ \mbox{\hyperlink{classTexture_a0b3765fe5b1a6847db044b88613efeff}{Texture}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classTexture_a4982622ddb7a07eaa917981cc512264d}{Texture}}\ \&other)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00082\ \ \ \mbox{\hyperlink{classTexture_a4982622ddb7a07eaa917981cc512264d}{Texture}}\ \&\mbox{\hyperlink{classTexture_a8e209c709bfa2107baf790324f12ef53}{operator=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classTexture_a4982622ddb7a07eaa917981cc512264d}{Texture}}\ \&other)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00094\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classTexture_a3840dc7429982ffaddeafc8d62345b5d}{bind}}();}
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00101\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classTexture_a8480eed7ed703a937c3e6ab528f559bd}{unbind}}();}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00108\ \ \ \mbox{\hyperlink{classTexture_a09c4bcb7462f64c1d20fa69dba3cee8a}{\string~Texture}}();}
+\DoxyCodeLine{00109\ \};}
+\DoxyCodeLine{00110\ }
+\DoxyCodeLine{00128\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classTextureBindingGuard_ab9e4fb865982d696bad2c363f188036d}{TextureBindingGuard}}\ \{}
+\DoxyCodeLine{00129\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00130\ \ \ \textcolor{keywordtype}{int}\ m\_Target;}
+\DoxyCodeLine{00131\ \ \ \textcolor{keywordtype}{int}\ m\_PreviousBinding;}
+\DoxyCodeLine{00132\ \ \ \textcolor{keywordtype}{bool}\ m\_Valid;}
+\DoxyCodeLine{00133\ }
+\DoxyCodeLine{00134\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00141\ \ \ \mbox{\hyperlink{classTextureBindingGuard_ab9e4fb865982d696bad2c363f188036d}{TextureBindingGuard}}(\textcolor{keywordtype}{int}\ target);}
+\DoxyCodeLine{00142\ }
+\DoxyCodeLine{00146\ \ \ \mbox{\hyperlink{classTextureBindingGuard_a703d9dada050edb812356766f2833ff1}{\string~TextureBindingGuard}}();}
+\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00148\ \ \ \mbox{\hyperlink{classTextureBindingGuard_ab9e4fb865982d696bad2c363f188036d}{TextureBindingGuard}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classTextureBindingGuard_ab9e4fb865982d696bad2c363f188036d}{TextureBindingGuard}}\ \&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00149\ \ \ \mbox{\hyperlink{classTextureBindingGuard_ab9e4fb865982d696bad2c363f188036d}{TextureBindingGuard}}\ \&operator=(\textcolor{keyword}{const}\ \mbox{\hyperlink{classTextureBindingGuard_ab9e4fb865982d696bad2c363f188036d}{TextureBindingGuard}}\ \&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00150\ \};}
+
+\end{DoxyCode}
