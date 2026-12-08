@@ -1,0 +1,165 @@
+\doxysection{Buffer Class Reference}
+\hypertarget{classBuffer}{}\label{classBuffer}\index{Buffer@{Buffer}}
+
+
+Abstract base class for GPU buffer objects.  
+
+
+
+
+{\ttfamily \#include $<$Buffer.\+h$>$}
+
+Inheritance diagram for Buffer\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classBuffer}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classBuffer_a92fd371409790ee64d2ca9bdaec2dd1a}{Buffer}} ()=default
+\begin{DoxyCompactList}\small\item\em Constructs an empty buffer object. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classBuffer_a0778d71a0805307d1bf2da125e02052f}{bind}} ()=0
+\begin{DoxyCompactList}\small\item\em Binds this buffer to the appropriate graphics API target. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classBuffer_a8c2897c184b255ba4e08448aba042eb4}{set\+Data}} (size\+\_\+t size, const void \texorpdfstring{$\ast$}{*}data, SENG\+\_\+\+Buffer\+Type btype)=0
+\begin{DoxyCompactList}\small\item\em Uploads data to the GPU buffer. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classBuffer_a7e1968d0cd842d427ce9e6c1df47a9e1}{Buffer}} (const \mbox{\hyperlink{classBuffer}{Buffer}} \&other)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classBuffer}{Buffer}} \& \mbox{\hyperlink{classBuffer_ae8ad38bd6207801957c6d2ce5364c819}{operator=}} (const \mbox{\hyperlink{classBuffer}{Buffer}} \&other)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy assignment operator. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{classBuffer_a5ea95c17afde486f409c4fe5d61f7296}{\texorpdfstring{$\sim$}{\string~}\+Buffer}} ()=0
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classBuffer_ad4b640429f93e58e032b796f43fcac95}\label{classBuffer_ad4b640429f93e58e032b796f43fcac95} 
+unsigned int {\bfseries m\+\_\+\+ID}
+\begin{DoxyCompactList}\small\item\em Open\+GL identifier associated with this buffer object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Abstract base class for GPU buffer objects. 
+
+Provides a common interface for managing GPU buffers. Derived classes are responsible for implementing the actual buffer binding and data upload operations.
+
+This class is intended to be used as a polymorphic interface for different types of graphics buffers.
+
+\begin{DoxyNote}{Note}
+Copy construction and copy assignment are disabled to prevent accidental duplication of GPU resource ownership. 
+\end{DoxyNote}
+
+
+\label{doc-constructors}
+\Hypertarget{classBuffer_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classBuffer_a92fd371409790ee64d2ca9bdaec2dd1a}\index{Buffer@{Buffer}!Buffer@{Buffer}}
+\index{Buffer@{Buffer}!Buffer@{Buffer}}
+\doxysubsubsection{\texorpdfstring{Buffer()}{Buffer()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classBuffer_a92fd371409790ee64d2ca9bdaec2dd1a} 
+Buffer\+::\+Buffer (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}}
+
+
+
+Constructs an empty buffer object. 
+
+The actual GPU resource initialization is left to derived classes. \Hypertarget{classBuffer_a7e1968d0cd842d427ce9e6c1df47a9e1}\index{Buffer@{Buffer}!Buffer@{Buffer}}
+\index{Buffer@{Buffer}!Buffer@{Buffer}}
+\doxysubsubsection{\texorpdfstring{Buffer()}{Buffer()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classBuffer_a7e1968d0cd842d427ce9e6c1df47a9e1} 
+Buffer\+::\+Buffer (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classBuffer}{Buffer}} \&}]{other}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+
+
+Deleted copy constructor. 
+
+Prevents copying of buffer objects and potential duplication of GPU resource ownership.
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & \doxylink{classBuffer}{Buffer} instance to copy. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classBuffer_a5ea95c17afde486f409c4fe5d61f7296}\index{Buffer@{Buffer}!````~Buffer@{\texorpdfstring{$\sim$}{\string~}Buffer}}
+\index{````~Buffer@{\texorpdfstring{$\sim$}{\string~}Buffer}!Buffer@{Buffer}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Buffer()}{\string~Buffer()}}
+{\footnotesize\ttfamily \label{classBuffer_a5ea95c17afde486f409c4fe5d61f7296} 
+Buffer\+::\texorpdfstring{$\sim$}{\string~}\+Buffer (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}, {\ttfamily [default]}}
+
+
+
+Virtual destructor. 
+
+Ensures proper destruction of derived buffer objects when deleted through a base class pointer. 
+
+\label{doc-func-members}
+\Hypertarget{classBuffer_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classBuffer_a0778d71a0805307d1bf2da125e02052f}\index{Buffer@{Buffer}!bind@{bind}}
+\index{bind@{bind}!Buffer@{Buffer}}
+\doxysubsubsection{\texorpdfstring{bind()}{bind()}}
+{\footnotesize\ttfamily \label{classBuffer_a0778d71a0805307d1bf2da125e02052f} 
+virtual void Buffer\+::bind (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Binds this buffer to the appropriate graphics API target. 
+
+Must be implemented by derived classes. 
+
+Implemented in \mbox{\hyperlink{classEBO_a0fc0d95ce8b37f98a256f4dd8581c33f}{EBO}}, and \mbox{\hyperlink{classVBO_a63c913f623e45e6e7c03506a6705ea21}{VBO}}.
+
+\Hypertarget{classBuffer_ae8ad38bd6207801957c6d2ce5364c819}\index{Buffer@{Buffer}!operator=@{operator=}}
+\index{operator=@{operator=}!Buffer@{Buffer}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \label{classBuffer_ae8ad38bd6207801957c6d2ce5364c819} 
+\mbox{\hyperlink{classBuffer}{Buffer}} \& Buffer\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classBuffer}{Buffer}} \&}]{other}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+
+
+Deleted copy assignment operator. 
+
+Prevents assigning one buffer instance to another.
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & \doxylink{classBuffer}{Buffer} instance to assign. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Not applicable. 
+\end{DoxyReturn}
+\Hypertarget{classBuffer_a8c2897c184b255ba4e08448aba042eb4}\index{Buffer@{Buffer}!setData@{setData}}
+\index{setData@{setData}!Buffer@{Buffer}}
+\doxysubsubsection{\texorpdfstring{setData()}{setData()}}
+{\footnotesize\ttfamily \label{classBuffer_a8c2897c184b255ba4e08448aba042eb4} 
+virtual void Buffer\+::set\+Data (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{size}{, }\item[{const void \texorpdfstring{$\ast$}{*}}]{data}{, }\item[{SENG\+\_\+\+Buffer\+Type}]{btype}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Uploads data to the GPU buffer. 
+
+Transfers the provided data to the buffer using the specified usage pattern.
+
+
+\begin{DoxyParams}{Parameters}
+{\em size} & Size of the data in bytes. \\
+\hline
+{\em data} & Pointer to the source data. \\
+\hline
+{\em btype} & Intended buffer usage pattern.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Note}
+The interpretation of the data and the underlying GPU operations depend on the concrete buffer implementation. 
+\end{DoxyNote}
+
+
+Implemented in \mbox{\hyperlink{classEBO_a08b67d320681ca6f85dfc06bd1a40806}{EBO}}, and \mbox{\hyperlink{classVBO_a6239d35d0cea803c4e056a2d20f64981}{VBO}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/src/rendering/Buffer.\+h\item 
+engine/src/rendering/Buffer.\+cpp\end{DoxyCompactItemize}

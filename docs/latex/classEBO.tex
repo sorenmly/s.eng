@@ -1,0 +1,85 @@
+\doxysection{EBO Class Reference}
+\hypertarget{classEBO}{}\label{classEBO}\index{EBO@{EBO}}
+Inheritance diagram for EBO\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classEBO}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual void \mbox{\hyperlink{classEBO_a0fc0d95ce8b37f98a256f4dd8581c33f}{bind}} ()
+\begin{DoxyCompactList}\small\item\em Binds this buffer to the appropriate graphics API target. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classEBO_a08b67d320681ca6f85dfc06bd1a40806}{set\+Data}} (size\+\_\+t size, const void \texorpdfstring{$\ast$}{*}data, SENG\+\_\+\+Buffer\+Type btype)
+\begin{DoxyCompactList}\small\item\em Uploads data to the GPU buffer. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classBuffer}{Buffer}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classBuffer_a92fd371409790ee64d2ca9bdaec2dd1a}{Buffer}} ()=default
+\begin{DoxyCompactList}\small\item\em Constructs an empty buffer object. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classBuffer_a7e1968d0cd842d427ce9e6c1df47a9e1}{Buffer}} (const \mbox{\hyperlink{classBuffer}{Buffer}} \&other)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classBuffer}{Buffer}} \& \mbox{\hyperlink{classBuffer_ae8ad38bd6207801957c6d2ce5364c819}{operator=}} (const \mbox{\hyperlink{classBuffer}{Buffer}} \&other)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy assignment operator. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{classBuffer_a5ea95c17afde486f409c4fe5d61f7296}{\texorpdfstring{$\sim$}{\string~}\+Buffer}} ()=0
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{classBuffer}{Buffer}}}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int {\bfseries m\+\_\+\+ID}
+\begin{DoxyCompactList}\small\item\em Open\+GL identifier associated with this buffer object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\label{doc-func-members}
+\Hypertarget{classEBO_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classEBO_a0fc0d95ce8b37f98a256f4dd8581c33f}\index{EBO@{EBO}!bind@{bind}}
+\index{bind@{bind}!EBO@{EBO}}
+\doxysubsubsection{\texorpdfstring{bind()}{bind()}}
+{\footnotesize\ttfamily \label{classEBO_a0fc0d95ce8b37f98a256f4dd8581c33f} 
+void EBO\+::bind (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Binds this buffer to the appropriate graphics API target. 
+
+Must be implemented by derived classes. 
+
+Implements \mbox{\hyperlink{classBuffer_a0778d71a0805307d1bf2da125e02052f}{Buffer}}.
+
+\Hypertarget{classEBO_a08b67d320681ca6f85dfc06bd1a40806}\index{EBO@{EBO}!setData@{setData}}
+\index{setData@{setData}!EBO@{EBO}}
+\doxysubsubsection{\texorpdfstring{setData()}{setData()}}
+{\footnotesize\ttfamily \label{classEBO_a08b67d320681ca6f85dfc06bd1a40806} 
+void EBO\+::set\+Data (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{size}{, }\item[{const void \texorpdfstring{$\ast$}{*}}]{data}{, }\item[{SENG\+\_\+\+Buffer\+Type}]{btype}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Uploads data to the GPU buffer. 
+
+Transfers the provided data to the buffer using the specified usage pattern.
+
+
+\begin{DoxyParams}{Parameters}
+{\em size} & Size of the data in bytes. \\
+\hline
+{\em data} & Pointer to the source data. \\
+\hline
+{\em btype} & Intended buffer usage pattern.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Note}
+The interpretation of the data and the underlying GPU operations depend on the concrete buffer implementation. 
+\end{DoxyNote}
+
+
+Implements \mbox{\hyperlink{classBuffer_a8c2897c184b255ba4e08448aba042eb4}{Buffer}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/src/rendering/Buffer.\+h\item 
+engine/src/rendering/Buffer.\+cpp\end{DoxyCompactItemize}

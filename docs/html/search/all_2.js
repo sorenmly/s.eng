@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['drawupdate_0',['drawUpdate',['../classseng_1_1window.html#a59406dac592bab14a3c2cf608618a77c',1,'seng::window']]]
+  ['clear_0',['clear',['../classseng_1_1renderer.html#a83645272c72b9608044f37aef07bd8e3',1,'seng::renderer::clear(seng::vec4&lt; double &gt; color)'],['../classseng_1_1renderer.html#a897048ec5d08cf88fa9b6526ef32bdad',1,'seng::renderer::clear(seng::vec4&lt; float &gt; color)']]],
+  ['creating_20a_20window_1',['Creating a window',['../gettingstarted.html#creatingwindow',1,'']]]
 ];

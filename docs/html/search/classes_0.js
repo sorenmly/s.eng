@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['log_0',['log',['../classseng_1_1log.html',1,'seng']]]
+  ['buffer_0',['Buffer',['../classBuffer.html',1,'']]]
 ];

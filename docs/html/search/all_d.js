@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['warn_0',['warn',['../classseng_1_1log.html#a07379d47ab5a99d35d16d2a3b82a979f',1,'seng::log']]],
-  ['window_1',['window',['../gettingstarted.html#creatingwindow',1,'Creating a window'],['../classseng_1_1window.html',1,'seng::window'],['../classseng_1_1window.html#a43a240bbdce1492e7117eccefc482bad',1,'seng::window::window(int width, int height, const char *title)'],['../classseng_1_1window.html#a1d8060fe3269f63399a394779843ea88',1,'seng::window::window(const window &amp;other)=delete']]]
+  ['texture_0',['Texture',['../classTexture.html',1,'Texture'],['../classTexture.html#a4982622ddb7a07eaa917981cc512264d',1,'Texture::Texture(const char *path, TextureSettings settings)'],['../classTexture.html#a0b3765fe5b1a6847db044b88613efeff',1,'Texture::Texture(const Texture &amp;other)=delete']]],
+  ['texturebindingguard_1',['TextureBindingGuard',['../classTextureBindingGuard.html',1,'TextureBindingGuard'],['../classTextureBindingGuard.html#ab9e4fb865982d696bad2c363f188036d',1,'TextureBindingGuard::TextureBindingGuard()']]],
+  ['texturesettings_2',['TextureSettings',['../structTextureSettings.html',1,'']]]
 ];

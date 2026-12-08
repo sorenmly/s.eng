@@ -1,0 +1,66 @@
+\doxysection{Shader.\+h}
+\hypertarget{Shader_8h_source}{}\label{Shader_8h_source}\index{engine/src/rendering/Shader.h@{engine/src/rendering/Shader.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}Buffer.h"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <utilities/Util.h>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{enum\ class}\ SENG\_ShaderType\ \{}
+\DoxyCodeLine{00008\ \ \ Vertex,}
+\DoxyCodeLine{00009\ \ \ Fragment,}
+\DoxyCodeLine{00010\ \ \ Geometry,}
+\DoxyCodeLine{00011\ \};}
+\DoxyCodeLine{00012\ \textcolor{keyword}{typedef}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ GLenum;}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ GLenum\ toGLShaderType(SENG\_ShaderType\ type);}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classShader_a9a099cfdecb149c776f77bc51857e0ab}{Shader}}\ \{}
+\DoxyCodeLine{00024\ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{class\ }ShaderProgram;}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00028\ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ m\_ID;}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00039\ \ \ \mbox{\hyperlink{classShader_a9a099cfdecb149c776f77bc51857e0ab}{Shader}}(\textcolor{keyword}{const}\ std::string\ \&path,\ SENG\_ShaderType\ type);}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00047\ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{classShader_aff01df87e8a102f270b5b135a295e59d}{\string~Shader}}();}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00054\ \ \ \mbox{\hyperlink{classShader_a9a099cfdecb149c776f77bc51857e0ab}{Shader}}\ \&\mbox{\hyperlink{classShader_a2132744bbb8c1751ceca00d2676cb6ef}{operator=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classShader_a9a099cfdecb149c776f77bc51857e0ab}{Shader}}\ \&other)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00061\ \ \ \mbox{\hyperlink{classShader_af837bf8818fa4822066f68e3f5036be1}{Shader}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classShader_a9a099cfdecb149c776f77bc51857e0ab}{Shader}}\ \&other)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00062\ \};}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00072\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classShaderProgram_a1692371b4b4f11e27a084e22029323b0}{ShaderProgram}}\ \{}
+\DoxyCodeLine{00073\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00087\ \ \ \mbox{\hyperlink{classShaderProgram_a1692371b4b4f11e27a084e22029323b0}{ShaderProgram}}(\mbox{\hyperlink{classShader}{Shader}}\ \&vertex,\ \mbox{\hyperlink{classShader}{Shader}}\ \&fragment);}
+\DoxyCodeLine{00088\ }
+\DoxyCodeLine{00094\ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{classShaderProgram_a2d2eadcfc48cc2e2ddb82aba70553a9f}{\string~ShaderProgram}}();}
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00103\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classShaderProgram_a538af17b5df18b538ab821e268db461e}{bind}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00104\ }
+\DoxyCodeLine{00110\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classShaderProgram_a8e501476d7ddc6a2d59ead323bd5f39a}{unbind}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00120\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classShaderProgram_aae32ce8417b34740b0b48ffd8454c63d}{setInt}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keywordtype}{int}\ value);}
+\DoxyCodeLine{00121\ }
+\DoxyCodeLine{00130\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classShaderProgram_a092d3e2c86b5d268d79e7bb6d0ccd427}{setFloat}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keywordtype}{float}\ value);}
+\DoxyCodeLine{00131\ }
+\DoxyCodeLine{00138\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classShaderProgram_a3a245e963cafb8b5c50c4e2646db5e39}{setVec2}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classseng_1_1vec2}{seng::vec2<float>}}\ \&value);}
+\DoxyCodeLine{00139\ }
+\DoxyCodeLine{00146\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classShaderProgram_a3a245e963cafb8b5c50c4e2646db5e39}{setVec2}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classseng_1_1vec2}{seng::vec2<int>}}\ \&value);}
+\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00154\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classShaderProgram_a0884984443f56c11b2f3a007967fc311}{setVec3}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classseng_1_1vec3}{seng::vec3<float>}}\ \&value);}
+\DoxyCodeLine{00155\ }
+\DoxyCodeLine{00162\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classShaderProgram_a0884984443f56c11b2f3a007967fc311}{setVec3}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classseng_1_1vec3}{seng::vec3<int>}}\ \&value);}
+\DoxyCodeLine{00163\ }
+\DoxyCodeLine{00170\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classShaderProgram_a753a9b4a6c38b8b3ed13e63e7300a977}{setVec4}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classseng_1_1vec4}{seng::vec4<float>}}\ \&value);}
+\DoxyCodeLine{00171\ }
+\DoxyCodeLine{00178\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classShaderProgram_a753a9b4a6c38b8b3ed13e63e7300a977}{setVec4}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classseng_1_1vec4}{seng::vec4<int>}}\ \&value);}
+\DoxyCodeLine{00179\ }
+\DoxyCodeLine{00180\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00181\ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ m\_ID;}
+\DoxyCodeLine{00182\ \};}
+
+\end{DoxyCode}

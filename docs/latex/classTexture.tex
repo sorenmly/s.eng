@@ -1,0 +1,84 @@
+\doxysection{Texture Class Reference}
+\hypertarget{classTexture}{}\label{classTexture}\index{Texture@{Texture}}
+
+
+Represents a texture in the path and the settings (whose is represented by the \doxylink{structTextureSettings}{Texture\+Settings} structure) given in the constructor.  
+
+
+
+
+{\ttfamily \#include $<$Texture.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classTexture_a4982622ddb7a07eaa917981cc512264d}{Texture}} (const char \texorpdfstring{$\ast$}{*}path, \mbox{\hyperlink{structTextureSettings}{Texture\+Settings}} settings)
+\begin{DoxyCompactList}\small\item\em Sets the m\+\_\+\+Settings member variable, loads the texture given in the path argument, loads it in the m\+\_\+\+Data variable and generates the texture resource in the GPU, assigning the id in m\+\_\+\+ID. \end{DoxyCompactList}\item 
+\Hypertarget{classTexture_a0b3765fe5b1a6847db044b88613efeff}\label{classTexture_a0b3765fe5b1a6847db044b88613efeff} 
+{\bfseries Texture} (const \mbox{\hyperlink{classTexture}{Texture}} \&other)=delete
+\begin{DoxyCompactList}\small\item\em Deleted copy constructor to ensure RAII. \end{DoxyCompactList}\item 
+\Hypertarget{classTexture_a8e209c709bfa2107baf790324f12ef53}\label{classTexture_a8e209c709bfa2107baf790324f12ef53} 
+\mbox{\hyperlink{classTexture}{Texture}} \& {\bfseries operator=} (const \mbox{\hyperlink{classTexture}{Texture}} \&other)=delete
+\begin{DoxyCompactList}\small\item\em Deleted opereator "{}="{} overloading to ensure RAII. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classTexture_a3840dc7429982ffaddeafc8d62345b5d}{bind}} ()
+\begin{DoxyCompactList}\small\item\em Binds the texture for posthumous use. \end{DoxyCompactList}\item 
+\Hypertarget{classTexture_a8480eed7ed703a937c3e6ab528f559bd}\label{classTexture_a8480eed7ed703a937c3e6ab528f559bd} 
+void {\bfseries unbind} ()
+\begin{DoxyCompactList}\small\item\em Unbinds the texture. \end{DoxyCompactList}\item 
+\Hypertarget{classTexture_a09c4bcb7462f64c1d20fa69dba3cee8a}\label{classTexture_a09c4bcb7462f64c1d20fa69dba3cee8a} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Texture} ()
+\begin{DoxyCompactList}\small\item\em Frees the image from memory and the GL resource of the texture. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a texture in the path and the settings (whose is represented by the \doxylink{structTextureSettings}{Texture\+Settings} structure) given in the constructor. 
+
+\begin{DoxyNote}{Note}
+"{}="{} operator overloading and copy constructor is deleted to prevent double-\/free and other issues. (RAII) 
+\end{DoxyNote}
+
+
+\label{doc-constructors}
+\Hypertarget{classTexture_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classTexture_a4982622ddb7a07eaa917981cc512264d}\index{Texture@{Texture}!Texture@{Texture}}
+\index{Texture@{Texture}!Texture@{Texture}}
+\doxysubsubsection{\texorpdfstring{Texture()}{Texture()}}
+{\footnotesize\ttfamily \label{classTexture_a4982622ddb7a07eaa917981cc512264d} 
+Texture\+::\+Texture (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{path}{, }\item[{\mbox{\hyperlink{structTextureSettings}{Texture\+Settings}}}]{settings}{}\end{DoxyParamCaption})}
+
+
+
+Sets the m\+\_\+\+Settings member variable, loads the texture given in the path argument, loads it in the m\+\_\+\+Data variable and generates the texture resource in the GPU, assigning the id in m\+\_\+\+ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em path} & The path of the file for loading relative to the root folder. \\
+\hline
+{\em settings} & The settings of the \doxylink{classTexture}{Texture}, in which is represented by the \doxylink{structTextureSettings}{Texture\+Settings} structure. \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{classTexture_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classTexture_a3840dc7429982ffaddeafc8d62345b5d}\index{Texture@{Texture}!bind@{bind}}
+\index{bind@{bind}!Texture@{Texture}}
+\doxysubsubsection{\texorpdfstring{bind()}{bind()}}
+{\footnotesize\ttfamily \label{classTexture_a3840dc7429982ffaddeafc8d62345b5d} 
+void Texture\+::bind (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Binds the texture for posthumous use. 
+
+\begin{DoxyNote}{Note}
+It does not generates the texture with the image loaded in the constructor nor sets the settings. For this, use the member function Texture\+::make()! 
+\end{DoxyNote}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/src/rendering/Texture.\+h\item 
+engine/src/rendering/Texture.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,228 @@
+\doxysection{Shader\+Program Class Reference}
+\hypertarget{classShaderProgram}{}\label{classShaderProgram}\index{ShaderProgram@{ShaderProgram}}
+
+
+Represents a shader group component, made of a vertex and a fragment shader.  
+
+
+
+
+{\ttfamily \#include $<$Shader.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classShaderProgram_a1692371b4b4f11e27a084e22029323b0}{Shader\+Program}} (\mbox{\hyperlink{classShader}{Shader}} \&vertex, \mbox{\hyperlink{classShader}{Shader}} \&fragment)
+\begin{DoxyCompactList}\small\item\em Creates the shader program an attaches the vertex and fragment shaders to it. \end{DoxyCompactList}\item 
+\Hypertarget{classShaderProgram_a2d2eadcfc48cc2e2ddb82aba70553a9f}\label{classShaderProgram_a2d2eadcfc48cc2e2ddb82aba70553a9f} 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Shader\+Program} ()
+\begin{DoxyCompactList}\small\item\em Deletes the program automatically. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classShaderProgram_a538af17b5df18b538ab821e268db461e}{bind}} () const
+\begin{DoxyCompactList}\small\item\em Binds the current program (use). \end{DoxyCompactList}\item 
+\Hypertarget{classShaderProgram_a8e501476d7ddc6a2d59ead323bd5f39a}\label{classShaderProgram_a8e501476d7ddc6a2d59ead323bd5f39a} 
+void {\bfseries unbind} () const
+\begin{DoxyCompactList}\small\item\em Unbinds the current program. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classShaderProgram_aae32ce8417b34740b0b48ffd8454c63d}{set\+Int}} (const std\+::string \&name, int value)
+\begin{DoxyCompactList}\small\item\em Sends an integer to shader via uniforms. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classShaderProgram_a092d3e2c86b5d268d79e7bb6d0ccd427}{set\+Float}} (const std\+::string \&name, float value)
+\begin{DoxyCompactList}\small\item\em Sends a float to shader via uniforms. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classShaderProgram_a3a245e963cafb8b5c50c4e2646db5e39}{set\+Vec2}} (const std\+::string \&name, const \mbox{\hyperlink{classseng_1_1vec2}{seng\+::vec2}}$<$ float $>$ \&value)
+\begin{DoxyCompactList}\small\item\em Sends a vector 2 (vec2) to shader via uniforms. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classShaderProgram_a32df80a5cd0520092d3ac0b091b6f8c1}{set\+Vec2}} (const std\+::string \&name, const \mbox{\hyperlink{classseng_1_1vec2}{seng\+::vec2}}$<$ int $>$ \&value)
+\begin{DoxyCompactList}\small\item\em Sends a vector 2 (vec2) to shader via uniforms. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classShaderProgram_a0884984443f56c11b2f3a007967fc311}{set\+Vec3}} (const std\+::string \&name, const \mbox{\hyperlink{classseng_1_1vec3}{seng\+::vec3}}$<$ float $>$ \&value)
+\begin{DoxyCompactList}\small\item\em Sends a vector 3 (vec3) to shader via uniforms. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classShaderProgram_a2da232c3d793b5c0bfa17f0ad625203b}{set\+Vec3}} (const std\+::string \&name, const \mbox{\hyperlink{classseng_1_1vec3}{seng\+::vec3}}$<$ int $>$ \&value)
+\begin{DoxyCompactList}\small\item\em Sends a vector 3 (vec3) to shader via uniforms. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classShaderProgram_a753a9b4a6c38b8b3ed13e63e7300a977}{set\+Vec4}} (const std\+::string \&name, const \mbox{\hyperlink{classseng_1_1vec4}{seng\+::vec4}}$<$ float $>$ \&value)
+\begin{DoxyCompactList}\small\item\em Sends a vector 4 (vec4) to shader via uniforms. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classShaderProgram_ad1f3587ebd2ddda36d39a5ffbf16ae64}{set\+Vec4}} (const std\+::string \&name, const \mbox{\hyperlink{classseng_1_1vec4}{seng\+::vec4}}$<$ int $>$ \&value)
+\begin{DoxyCompactList}\small\item\em Sends a vector 4 (vec4) to shader via uniforms. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a shader group component, made of a vertex and a fragment shader. 
+
+\label{doc-constructors}
+\Hypertarget{classShaderProgram_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classShaderProgram_a1692371b4b4f11e27a084e22029323b0}\index{ShaderProgram@{ShaderProgram}!ShaderProgram@{ShaderProgram}}
+\index{ShaderProgram@{ShaderProgram}!ShaderProgram@{ShaderProgram}}
+\doxysubsubsection{\texorpdfstring{ShaderProgram()}{ShaderProgram()}}
+{\footnotesize\ttfamily \label{classShaderProgram_a1692371b4b4f11e27a084e22029323b0} 
+Shader\+Program\+::\+Shader\+Program (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classShader}{Shader}} \&}]{vertex}{, }\item[{\mbox{\hyperlink{classShader}{Shader}} \&}]{fragment}{}\end{DoxyParamCaption})}
+
+
+
+Creates the shader program an attaches the vertex and fragment shaders to it. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em vertex} & A vertex shader reference represented by the \doxylink{classShader}{Shader} class. \\
+\hline
+{\em fragmment} & A fragment shader reference represented by the \doxylink{classShader}{Shader} class.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Note}
+The parameters are references because the \doxylink{classShader}{Shader} class copy constructor is deleted. 
+\end{DoxyNote}
+
+
+\label{doc-func-members}
+\Hypertarget{classShaderProgram_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classShaderProgram_a538af17b5df18b538ab821e268db461e}\index{ShaderProgram@{ShaderProgram}!bind@{bind}}
+\index{bind@{bind}!ShaderProgram@{ShaderProgram}}
+\doxysubsubsection{\texorpdfstring{bind()}{bind()}}
+{\footnotesize\ttfamily \label{classShaderProgram_a538af17b5df18b538ab821e268db461e} 
+void Shader\+Program\+::bind (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Binds the current program (use). 
+
+\begin{DoxyNote}{Note}
+Wrapper to "{}gl\+Use\+Program"{} 
+\end{DoxyNote}
+\Hypertarget{classShaderProgram_a092d3e2c86b5d268d79e7bb6d0ccd427}\index{ShaderProgram@{ShaderProgram}!setFloat@{setFloat}}
+\index{setFloat@{setFloat}!ShaderProgram@{ShaderProgram}}
+\doxysubsubsection{\texorpdfstring{setFloat()}{setFloat()}}
+{\footnotesize\ttfamily \label{classShaderProgram_a092d3e2c86b5d268d79e7bb6d0ccd427} 
+void Shader\+Program\+::set\+Float (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{, }\item[{float}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Sends a float to shader via uniforms. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The uniform name in the shader. \\
+\hline
+{\em value} & The value of the uniform. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classShaderProgram_aae32ce8417b34740b0b48ffd8454c63d}\index{ShaderProgram@{ShaderProgram}!setInt@{setInt}}
+\index{setInt@{setInt}!ShaderProgram@{ShaderProgram}}
+\doxysubsubsection{\texorpdfstring{setInt()}{setInt()}}
+{\footnotesize\ttfamily \label{classShaderProgram_aae32ce8417b34740b0b48ffd8454c63d} 
+void Shader\+Program\+::set\+Int (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{, }\item[{int}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Sends an integer to shader via uniforms. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The uniform name in the shader. \\
+\hline
+{\em value} & The value of the uniform. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classShaderProgram_a3a245e963cafb8b5c50c4e2646db5e39}\index{ShaderProgram@{ShaderProgram}!setVec2@{setVec2}}
+\index{setVec2@{setVec2}!ShaderProgram@{ShaderProgram}}
+\doxysubsubsection{\texorpdfstring{setVec2()}{setVec2()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classShaderProgram_a3a245e963cafb8b5c50c4e2646db5e39} 
+void Shader\+Program\+::set\+Vec2 (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{, }\item[{const \mbox{\hyperlink{classseng_1_1vec2}{seng\+::vec2}}$<$ float $>$ \&}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Sends a vector 2 (vec2) to shader via uniforms. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The uniform name in the shader. \\
+\hline
+{\em value} & The value as \doxylink{classseng_1_1vec2}{seng\+::vec2$<$\+T$>$} of the uniform. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classShaderProgram_a32df80a5cd0520092d3ac0b091b6f8c1}\index{ShaderProgram@{ShaderProgram}!setVec2@{setVec2}}
+\index{setVec2@{setVec2}!ShaderProgram@{ShaderProgram}}
+\doxysubsubsection{\texorpdfstring{setVec2()}{setVec2()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classShaderProgram_a32df80a5cd0520092d3ac0b091b6f8c1} 
+void Shader\+Program\+::set\+Vec2 (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{, }\item[{const \mbox{\hyperlink{classseng_1_1vec2}{seng\+::vec2}}$<$ int $>$ \&}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Sends a vector 2 (vec2) to shader via uniforms. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The uniform name in the shader. \\
+\hline
+{\em value} & The value as \doxylink{classseng_1_1vec2}{seng\+::vec2$<$\+T$>$} of the uniform. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classShaderProgram_a0884984443f56c11b2f3a007967fc311}\index{ShaderProgram@{ShaderProgram}!setVec3@{setVec3}}
+\index{setVec3@{setVec3}!ShaderProgram@{ShaderProgram}}
+\doxysubsubsection{\texorpdfstring{setVec3()}{setVec3()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classShaderProgram_a0884984443f56c11b2f3a007967fc311} 
+void Shader\+Program\+::set\+Vec3 (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{, }\item[{const \mbox{\hyperlink{classseng_1_1vec3}{seng\+::vec3}}$<$ float $>$ \&}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Sends a vector 3 (vec3) to shader via uniforms. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The uniform name in the shader. \\
+\hline
+{\em value} & The value as \doxylink{classseng_1_1vec3}{seng\+::vec3$<$\+T$>$} of the uniform. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classShaderProgram_a2da232c3d793b5c0bfa17f0ad625203b}\index{ShaderProgram@{ShaderProgram}!setVec3@{setVec3}}
+\index{setVec3@{setVec3}!ShaderProgram@{ShaderProgram}}
+\doxysubsubsection{\texorpdfstring{setVec3()}{setVec3()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classShaderProgram_a2da232c3d793b5c0bfa17f0ad625203b} 
+void Shader\+Program\+::set\+Vec3 (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{, }\item[{const \mbox{\hyperlink{classseng_1_1vec3}{seng\+::vec3}}$<$ int $>$ \&}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Sends a vector 3 (vec3) to shader via uniforms. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The uniform name in the shader. \\
+\hline
+{\em value} & The value as \doxylink{classseng_1_1vec3}{seng\+::vec3$<$\+T$>$} of the uniform. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classShaderProgram_a753a9b4a6c38b8b3ed13e63e7300a977}\index{ShaderProgram@{ShaderProgram}!setVec4@{setVec4}}
+\index{setVec4@{setVec4}!ShaderProgram@{ShaderProgram}}
+\doxysubsubsection{\texorpdfstring{setVec4()}{setVec4()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classShaderProgram_a753a9b4a6c38b8b3ed13e63e7300a977} 
+void Shader\+Program\+::set\+Vec4 (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{, }\item[{const \mbox{\hyperlink{classseng_1_1vec4}{seng\+::vec4}}$<$ float $>$ \&}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Sends a vector 4 (vec4) to shader via uniforms. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The uniform name in the shader. \\
+\hline
+{\em value} & The value as \doxylink{classseng_1_1vec4}{seng\+::vec4$<$\+T$>$} of the uniform. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classShaderProgram_ad1f3587ebd2ddda36d39a5ffbf16ae64}\index{ShaderProgram@{ShaderProgram}!setVec4@{setVec4}}
+\index{setVec4@{setVec4}!ShaderProgram@{ShaderProgram}}
+\doxysubsubsection{\texorpdfstring{setVec4()}{setVec4()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classShaderProgram_ad1f3587ebd2ddda36d39a5ffbf16ae64} 
+void Shader\+Program\+::set\+Vec4 (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{, }\item[{const \mbox{\hyperlink{classseng_1_1vec4}{seng\+::vec4}}$<$ int $>$ \&}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Sends a vector 4 (vec4) to shader via uniforms. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The uniform name in the shader. \\
+\hline
+{\em value} & The value as \doxylink{classseng_1_1vec4}{seng\+::vec4$<$\+T$>$} of the uniform. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+engine/src/rendering/Shader.\+h\item 
+engine/src/rendering/Shader.\+cpp\end{DoxyCompactItemize}

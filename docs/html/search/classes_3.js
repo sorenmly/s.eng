@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['window_0',['window',['../classseng_1_1window.html',1,'seng']]]
+  ['log_0',['log',['../classseng_1_1log.html',1,'seng']]]
 ];

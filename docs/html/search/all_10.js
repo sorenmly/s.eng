@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['z_0',['z',['../classseng_1_1vec3.html#aad6b1c6fa6d04c92b4e3c7b0c583dc38',1,'seng::vec3::z'],['../classseng_1_1vec4.html#a1ccb2ff48270aed112567ab67f36d70c',1,'seng::vec4::z']]]
+  ['warn_0',['warn',['../classseng_1_1log.html#a07379d47ab5a99d35d16d2a3b82a979f',1,'seng::log']]],
+  ['window_1',['window',['../gettingstarted.html#creatingwindow',1,'Creating a window'],['../classseng_1_1window.html',1,'seng::window'],['../classseng_1_1window.html#a43a240bbdce1492e7117eccefc482bad',1,'seng::window::window(int width, int height, const char *title)'],['../classseng_1_1window.html#a1d8060fe3269f63399a394779843ea88',1,'seng::window::window(const window &amp;other)=delete']]]
 ];
