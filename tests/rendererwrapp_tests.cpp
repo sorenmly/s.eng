@@ -1,10 +1,10 @@
-#include "Texture.h"
 #include <Buffer.h>
 #include <Shader.h>
+#include <Texture.h>
 #include <rendering/Renderer.h>
 #include <seng.h>
 
-#include <glad/glad.h>
+#include "../vendor/glad/include/glad/gl.h"
 
 int main() {
 

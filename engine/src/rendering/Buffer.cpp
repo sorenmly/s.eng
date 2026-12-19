@@ -1,5 +1,5 @@
 #include "Buffer.h"
-#include <glad/glad.h>
+#include <glad/gl.h>
 #include <iostream>
 
 void checkGLError(const char *file, int line) {

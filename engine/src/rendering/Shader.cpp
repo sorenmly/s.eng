@@ -1,10 +1,9 @@
-
 #include "Shader.h"
 
 #include <fstream>
 #include <sstream>
 
-#include <glad/glad.h>
+#include <glad/gl.h>
 #include <utilities/Logging.h>
 
 GLenum toGLShaderType(SENG_ShaderType type) {
