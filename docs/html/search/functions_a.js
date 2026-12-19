@@ -1,5 +1,9 @@
 var searchData=
 [
+<<<<<<< HEAD
+  ['setdata_0',['setData',['../classBuffer.html#a8c2897c184b255ba4e08448aba042eb4',1,'Buffer::setData()'],['../classVBO.html#a6239d35d0cea803c4e056a2d20f64981',1,'VBO::setData()']]],
+  ['shouldclose_1',['shouldClose',['../classseng_1_1window.html#a567d103dbbdb4405b51f20e47608f0fd',1,'seng::window']]]
+=======
   ['setattribute_0',['setAttribute',['../classVAO.html#ae0dd0f47ab7c5a34a14497c0b7b6b3c6',1,'VAO']]],
   ['setdata_1',['setData',['../classBuffer.html#a8c2897c184b255ba4e08448aba042eb4',1,'Buffer::setData()'],['../classVBO.html#a6239d35d0cea803c4e056a2d20f64981',1,'VBO::setData()'],['../classEBO.html#a08b67d320681ca6f85dfc06bd1a40806',1,'EBO::setData()']]],
   ['setfloat_2',['setFloat',['../classShaderProgram.html#a092d3e2c86b5d268d79e7bb6d0ccd427',1,'ShaderProgram']]],
@@ -10,4 +14,5 @@ var searchData=
   ['shader_7',['Shader',['../classShader.html#a9a099cfdecb149c776f77bc51857e0ab',1,'Shader::Shader(const std::string &amp;path, SENG_ShaderType type)'],['../classShader.html#af837bf8818fa4822066f68e3f5036be1',1,'Shader::Shader(const Shader &amp;other)=delete']]],
   ['shaderprogram_8',['ShaderProgram',['../classShaderProgram.html#a1692371b4b4f11e27a084e22029323b0',1,'ShaderProgram']]],
   ['shouldclose_9',['shouldClose',['../classseng_1_1window.html#a567d103dbbdb4405b51f20e47608f0fd',1,'seng::window']]]
+>>>>>>> feature/renderer
 ];

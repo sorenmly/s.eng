@@ -1,5 +1,10 @@
 var searchData=
 [
+<<<<<<< HEAD
+  ['setdata_0',['setData',['../classBuffer.html#a8c2897c184b255ba4e08448aba042eb4',1,'Buffer::setData()'],['../classVBO.html#a6239d35d0cea803c4e056a2d20f64981',1,'VBO::setData()']]],
+  ['shouldclose_1',['shouldClose',['../classseng_1_1window.html#a567d103dbbdb4405b51f20e47608f0fd',1,'seng::window']]],
+  ['started_2',['Getting Started',['../gettingstarted.html',1,'']]]
+=======
   ['setattribute_0',['setAttribute',['../classVAO.html#ae0dd0f47ab7c5a34a14497c0b7b6b3c6',1,'VAO']]],
   ['setdata_1',['setData',['../classBuffer.html#a8c2897c184b255ba4e08448aba042eb4',1,'Buffer::setData()'],['../classVBO.html#a6239d35d0cea803c4e056a2d20f64981',1,'VBO::setData()'],['../classEBO.html#a08b67d320681ca6f85dfc06bd1a40806',1,'EBO::setData()']]],
   ['setfloat_2',['setFloat',['../classShaderProgram.html#a092d3e2c86b5d268d79e7bb6d0ccd427',1,'ShaderProgram']]],
@@ -13,4 +18,5 @@ var searchData=
   ['started_10',['Getting Started',['../gettingstarted.html',1,'']]],
   ['stbi_5finfo_5fres_11',['stbi_info_res',['../structstbi__info__res.html',1,'']]],
   ['stbi_5fio_5fcallbacks_12',['stbi_io_callbacks',['../structstbi__io__callbacks.html',1,'']]]
+>>>>>>> feature/renderer
 ];

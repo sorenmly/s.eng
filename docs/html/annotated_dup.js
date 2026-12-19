@@ -10,6 +10,8 @@ var annotated_dup =
       [ "window", "classseng_1_1window.html", "classseng_1_1window" ]
     ] ],
     [ "Buffer", "classBuffer.html", "classBuffer" ],
+<<<<<<< HEAD
+=======
     [ "EBO", "classEBO.html", "classEBO" ],
     [ "Shader", "classShader.html", "classShader" ],
     [ "ShaderProgram", "classShaderProgram.html", "classShaderProgram" ],
@@ -19,5 +21,6 @@ var annotated_dup =
     [ "TextureBindingGuard", "classTextureBindingGuard.html", "classTextureBindingGuard" ],
     [ "TextureSettings", "structTextureSettings.html", null ],
     [ "VAO", "classVAO.html", "classVAO" ],
+>>>>>>> feature/renderer
     [ "VBO", "classVBO.html", "classVBO" ]
 ];

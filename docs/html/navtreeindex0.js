@@ -1,6 +1,29 @@
 var NAVTREEINDEX0 =
 {
 "Buffer_8h_source.html":[2,0,0,1,0,0],
+<<<<<<< HEAD
+"Inputs_8h_source.html":[2,0,0,0,0,0],
+"Logging_8h_source.html":[2,0,0,0,0,1],
+"Renderer_8h_source.html":[2,0,0,0,0,2],
+"Util_8h_source.html":[2,0,0,0,0,4],
+"Window_8h_source.html":[2,0,0,0,0,5],
+"annotated.html":[1,0],
+"classBuffer.html":[1,0,1],
+"classBuffer.html#a0778d71a0805307d1bf2da125e02052f":[1,0,1,3],
+"classBuffer.html#a6b1dd0a05b24d4668973df226842326f":[1,0,1,6],
+"classBuffer.html#a7e1968d0cd842d427ce9e6c1df47a9e1":[1,0,1,1],
+"classBuffer.html#a8c2897c184b255ba4e08448aba042eb4":[1,0,1,5],
+"classBuffer.html#a92fd371409790ee64d2ca9bdaec2dd1a":[1,0,1,0],
+"classBuffer.html#aca41f42f665cd786b28b17addb2c738e":[1,0,1,2],
+"classBuffer.html#ae8ad38bd6207801957c6d2ce5364c819":[1,0,1,4],
+"classVBO.html":[1,0,2],
+"classVBO.html#a3b1d76f875e2e49caa2631132480416b":[1,0,2,2],
+"classVBO.html#a6239d35d0cea803c4e056a2d20f64981":[1,0,2,5],
+"classVBO.html#a63c913f623e45e6e7c03506a6705ea21":[1,0,2,3],
+"classVBO.html#a6d82cd3fd1e4336e4d1afe81cde8d808":[1,0,2,1],
+"classVBO.html#aed7160a96e5c510cbc4d8ad4869bce83":[1,0,2,4],
+"classVBO.html#af5a8b2397bb46be7e78a692c348754c9":[1,0,2,0],
+=======
 "Input_8h_source.html":[2,0,0,0,0,0,0],
 "Logging_8h_source.html":[2,0,0,0,0,2,0],
 "Renderer_8h_source.html":[2,0,0,0,0,1,0],
@@ -63,6 +86,7 @@ var NAVTREEINDEX0 =
 "classVBO.html#a6d82cd3fd1e4336e4d1afe81cde8d808":[1,0,11,1],
 "classVBO.html#aa1f948bfcd73951c3a8369f5443f4678":[1,0,11,2],
 "classVBO.html#af5a8b2397bb46be7e78a692c348754c9":[1,0,11,0],
+>>>>>>> feature/renderer
 "classes.html":[1,1],
 "classseng_1_1input.html":[1,0,0,0],
 "classseng_1_1log.html":[1,0,0,1],
@@ -109,10 +133,15 @@ var NAVTREEINDEX0 =
 "classseng_1_1window.html#ac9facb62e77bc596a22cc593db5c7653":[1,0,0,6,9],
 "classseng_1_1window.html#af70e51acd4a8eab8b63f28903a446ba4":[1,0,0,6,6],
 "classseng_1_1window.html#af9f5550569e7bf4abef0d2c6d532f938":[1,0,0,6,8],
+<<<<<<< HEAD
+"dir_3d9126aa00c041bc0b8f859d1965a0f4.html":[2,0,0,1],
+"dir_83a159ef5092a4dad83f64b936cda1c6.html":[2,0,0,1,0],
+=======
 "dir_260e218f031d3eb4654fcbc681086fc4.html":[2,0,0,0,0,0],
 "dir_3d9126aa00c041bc0b8f859d1965a0f4.html":[2,0,0,1],
 "dir_4981199cf637066e9650554edaa87466.html":[2,0,0,0,0,1],
 "dir_5b276422917158e190b2439a93f51c3a.html":[2,0,0,0,0,2],
+>>>>>>> feature/renderer
 "dir_996f45160da62e1a3d7f6046fad68f51.html":[2,0,0],
 "dir_bafa501d493553e442f19f5f8dd7b29c.html":[2,0,0,0],
 "dir_c82fe33ead33fcc3829b24ace9891300.html":[2,0,0,1,0],
@@ -129,9 +158,13 @@ var NAVTREEINDEX0 =
 "hierarchy.html":[1,2],
 "index.html":[],
 "pages.html":[],
+<<<<<<< HEAD
+"seng_8h_source.html":[2,0,0,0,0,3]
+=======
 "seng_8h_source.html":[2,0,0,0,0,3],
 "stb__image_8h_source.html":[2,0,0,1,0,2],
 "structTextureSettings.html":[1,0,9],
 "structstbi__info__res.html":[1,0,5],
 "structstbi__io__callbacks.html":[1,0,6]
+>>>>>>> feature/renderer
 };
